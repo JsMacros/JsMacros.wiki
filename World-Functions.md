@@ -12,11 +12,11 @@ Returns an ArrayList of the players within the player's render distance.
 Returns an ArrayList of all the players on the server.
 
 ## getBlock(int, int, int)
-*Example:* `world.getBlock(0, 50, 0)`
+*Example:* `world.getBlock(0, 50, 0);`
 
 Returns information about the block.
 
 ## getEntities()
-*Example:* `world.getEntities()`
+*Example:* `world.getEntities();`
 
 Returns a list of every entity within the player's render distance.
