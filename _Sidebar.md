@@ -1,5 +1,5 @@
 * [Home](https://github.com/wagyourtail/JsMacros/wiki)
-* Modules
+* Functions
   * [JsMacros](https://github.com/wagyourtail/JsMacros/wiki/JsMacros-Functions)
   * [Chat](https://github.com/wagyourtail/JsMacros/wiki/Chat-Functions)
   * [Keybind](https://github.com/wagyourtail/JsMacros/wiki/Keybind-Functions)
