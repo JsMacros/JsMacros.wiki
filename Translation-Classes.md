@@ -1,0 +1,59 @@
+In order to de-obfuscate some things for easier access in a compiled minecraft environment, I created some translation classes. Generally the names of these are similar to yarn names, and if a function you'd like access to is missing, either create a Pull-Request or make an Issue and I'll get around to it some time.
+you can see my documentation of them here, or directly see them [here](https://github.com/wagyourtail/JsMacros/tree/master/src/main/java/xyz/wagyourtail/jsmacros/reflector).
+
+## Translation Classes
+I've written these docs in JavaScript, and haven't implemented functions because that would be stupid, but they are implemented in Java.
+
+### BlockDataHelper
+```javascript
+class BlockDataHelper {
+     constructor(net.minecraft.block.Block, net.minecraft.block.entity.BlockEntity);
+     getId();             // returns a String.
+     getName();           // returns a String.
+     getNBT();            // returns a HashMap.
+     getRawBlock();       // returns the Block class that was passed in.
+     getRawBlockEntity(); // returns the BlockEntity class that was passed in.
+}
+```
+
+### EntityHelper
+```javascript
+class EntityHelper {
+     constructor(net.minecraft.entity.Entity);
+     getPos();  // returns a HashMap.
+     getName(); // returns a String.
+     getType(); // returns a String.
+     getRaw();  // returns the Entity class that was passed in.
+}
+```
+
+### PlayerEntityHelper
+```javascript
+class PlayerEntityHelper extends EntityHelper {
+    constructor(net.minecraft.entity.player.PlayerEntity);
+    getRaw(); // returns the PlayerEntity class that was passed in.
+}
+```
+
+### ItemStackHelper
+```javascript
+class ItemStackHelper {
+    constructor(net.minecraft.item.ItemStack);
+    getDamage();    // returns an Int.
+    getMaxDamage(); // returns an Int.
+    getName();      // returns a String.
+    getCount();     // returns an Int.
+    getMaxCount();  // returns an Int.
+    getItemID();    // returns a String.
+    getRaw();       // returns the ItemStack class that was passed in.
+}
+```
+
+### PlayerListHelper
+```javascript
+class PlayerListHelper {
+    constructor(net.minecraft.client.network.PlayerListEntry);
+    getName(); // returns a String.
+    getRaw();  // returns the PlayerListEntity class that was passed in.
+}
+```
