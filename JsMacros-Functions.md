@@ -1,11 +1,11 @@
 the JsMacros functions are:
 
-#### getProfile()
+## getProfile()
 *Example:* `jsmacros.getProfile()`
 
 returns the currently used `xyz.wagyourtail.jsmacros.profile.Profile` class.
 
-#### getConfig()
+## getConfig()
 *Example:* `jsmacros.getConfig()`
 
 returns the currently used `xyz.wagyourtail.jsmacros.config.ConfigManager` class.
