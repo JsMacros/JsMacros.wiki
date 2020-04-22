@@ -1,7 +1,7 @@
-#### [Home](https://github.com/wagyourtail/JsMacros/wiki)
+[Home](https://github.com/wagyourtail/JsMacros/wiki)
 <details>
     <summary>Modules</summary>
-    #### [Chat](https://github.com/wagyourtail/JsMacros/wiki/Chat-Functions)
+    [Chat](https://github.com/wagyourtail/JsMacros/wiki/Chat-Functions)
 
 </details>
-#### [Translation Classes](https://github.com/wagyourtail/JsMacros/wiki/Translation-Classes)
+[Translation Classes](https://github.com/wagyourtail/JsMacros/wiki/Translation-Classes)
