@@ -1,4 +1,8 @@
 * [Home](https://github.com/wagyourtail/JsMacros/wiki)
 * Modules
+  * [JsMacros](https://github.com/wagyourtail/JsMacros/wiki/JsMacros-Functions)
   * [Chat](https://github.com/wagyourtail/JsMacros/wiki/Chat-Functions)
+  * [Keybind](https://github.com/wagyourtail/JsMacros/wiki/Keybind-Functions)
+  * [Time](https://github.com/wagyourtail/JsMacros/wiki/Time-Functions)
+  * [World](https://github.com/wagyourtail/JsMacros/wiki/World-Functions)
 * [Translation Classes](https://github.com/wagyourtail/JsMacros/wiki/Translation-Classes)
