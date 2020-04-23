@@ -1,0 +1,56 @@
+The Inventory Class, methods are as follows:
+
+## click(int, int)
+*Example:* `inv.click(slot_number, mouse_button)`
+
+clicks a slot with a mouse button.
+
+## dragClick(ArrayList<Integer>, int)
+*Example:* `inv.dragClick([slot1,slot2,slot3], mouse_button)`
+
+does a drag-click with a mouse button. (the slots don't have to be in order or even adjacent, but when vanilla minecraft calls the underlying function they're always sorted...)
+
+## closeAndDrop()
+*Example:* `inv.closeAndDrop()`
+
+closes the inventory, (if the inventory/container is visible it will close the gui). also drops any "held on mouse" items.
+
+## close()
+*Example:* `inv.close()`
+
+closes the inventory, and open gui if applicable.
+
+## quick(int)
+*Example:* `inv.quick(slot)`
+
+simulates a shift-click on a slot.
+
+## getHeld()
+*Example:* `inv.getHeld()`
+
+returns an [ItemStackHelper](https://github.com/wagyourtail/JsMacros/wiki/Translation-Classes#itemstackhelper) of the held (by the mouse) item.
+
+## getSlot(int)
+*Example:* `inv.getSlot(slot)`
+
+returns an [ItemStackHelper](https://github.com/wagyourtail/JsMacros/wiki/Translation-Classes#itemstackhelper) of the slot.
+
+## getTotalSlots(inv)
+*Example:* `inv.getTotalSlots()`
+
+returns the size of the container/inventory.
+
+## split(int, int)
+*Example:* `inv.split(slot1, slot2)`
+
+splits the held stack into two slots. can be alternatively done with drag-click if this one has issues on some servers.
+
+## grabAll(int)
+*Example:* `inv.grabAll(slot)`
+
+does that double click on a slot thingy to move all of a type into/out-of a chest.
+
+## swap(int, int)
+*Example:* `inv.swap(slot1, slot2)`
+
+swaps the items in two slots.
