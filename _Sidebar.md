@@ -7,5 +7,5 @@
   * [World](https://github.com/wagyourtail/JsMacros/wiki/World-Functions)
   * [Player](https://github.com/wagyourtail/JsMacros/wiki/Player-Functions)
 * Classes
-  * [~~Inventory~~](https://github.com/wagyourtail/JsMacros/wiki/Inventory-Class)
+  * [Inventory](https://github.com/wagyourtail/JsMacros/wiki/Inventory-Class)
 * [Translation Classes](https://github.com/wagyourtail/JsMacros/wiki/Translation-Classes)
