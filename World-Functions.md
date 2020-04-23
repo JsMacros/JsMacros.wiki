@@ -4,19 +4,19 @@ the world functions are:
 ## getLoadedPlayers()
 *Example:* `world.getLoadedPlayers();`
 
-Returns an ArrayList of the players within the player's render distance.
+Returns an ArrayList of [PlayerEntityHelpers](https://github.com/wagyourtail/JsMacros/wiki/Translation-Classes#playerentityhelper) representing the players within the player's render distance.
 
 ## getPlayers()
 *Example:* `world.getPlayers();`
 
-Returns an ArrayList of all the players on the server.
+Returns an ArrayList of [PlayerListHelpers](https://github.com/wagyourtail/JsMacros/wiki/Translation-Classes#playerlisthelper) representing all the players on the server.
 
 ## getBlock(int, int, int)
 *Example:* `world.getBlock(0, 50, 0);`
 
-Returns information about the block.
+Returns a [BlockDataHelper](https://github.com/wagyourtail/JsMacros/wiki/Translation-Classes#blockdatahelper) showing information about the block.
 
 ## getEntities()
 *Example:* `world.getEntities();`
 
-Returns a list of every entity within the player's render distance.
+Returns an ArrayList of [EntityHelpers](https://github.com/wagyourtail/JsMacros/wiki/Translation-Classes#entityhelper) representing every entity within the player's render distance.
