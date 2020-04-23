@@ -1,4 +1,5 @@
 [Home](https://github.com/wagyourtail/JsMacros/wiki)
+* [Globals](https://github.com/wagyourtail/JsMacros/wiki/Globals)
 * Functions
   * [JsMacros](https://github.com/wagyourtail/JsMacros/wiki/JsMacros-Functions)
   * [Chat](https://github.com/wagyourtail/JsMacros/wiki/Chat-Functions)
