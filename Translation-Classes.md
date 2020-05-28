@@ -36,14 +36,14 @@ class PlayerEntityHelper extends EntityHelper {
 }
 ```
 
-### ClientPlayerEntityHelper
+### ClientPlayerEntityHelper *1.0.3+*
 ```javascript
 class ClientPlayerEntityHelper extends PlayerEntityHelper {
     constructor(net.minecraft.client.network.ClientPlayerEntity);
     getRaw();
 }
 ```
-### PlayerAbilitiesHelper
+### PlayerAbilitiesHelper *1.0.3+*
 ```javascript
 class PlayerAbilitiesHelper {
     constructor(net.minecraft.entity.player.PlayerAbilities);
@@ -51,6 +51,8 @@ class PlayerAbilitiesHelper {
     getFlying();
     getAllowFlying();
     getCreativeMode();
+    setFlying(bool);
+    setAllowFlying(bool);
     getFlySpeed();
     setFlySpeed(float);
     getRaw(); // returns the PlayerAbilities class.
