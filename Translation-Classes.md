@@ -31,10 +31,31 @@ class EntityHelper {
 ```javascript
 class PlayerEntityHelper extends EntityHelper {
     constructor(net.minecraft.entity.player.PlayerEntity);
+    getAbilities(); // returns a PlayerAbilitiesHelper. (1.0.3+)
     getRaw(); // returns the PlayerEntity class that was passed in.
 }
 ```
 
+### ClientPlayerEntityHelper
+```javascript
+class ClientPlayerEntityHelper extends PlayerEntityHelper {
+    constructor(net.minecraft.client.network.ClientPlayerEntity);
+    getRaw();
+}
+```
+### PlayerAbilitiesHelper
+```javascript
+class PlayerAbilitiesHelper {
+    constructor(net.minecraft.entity.player.PlayerAbilities);
+    getInvulnerable();
+    getFlying();
+    getAllowFlying();
+    getCreativeMode();
+    getFlySpeed();
+    setFlySpeed(float);
+    getRaw(); // returns the PlayerAbilities class.
+}
+```
 ### ItemStackHelper
 ```javascript
 class ItemStackHelper {
@@ -49,9 +70,10 @@ class ItemStackHelper {
 }
 ```
 
-### PlayerListHelper
+### PlayerListEntryHelper
+previously called `PlayerListHelper` in 1.0.2
 ```javascript
-class PlayerListHelper {
+class PlayerListEntryHelper {
     constructor(net.minecraft.client.network.PlayerListEntry);
     getName(); // returns a String.
     getRaw();  // returns the PlayerListEntity class that was passed in.
