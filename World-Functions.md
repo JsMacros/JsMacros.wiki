@@ -9,7 +9,7 @@ Returns an ArrayList of [PlayerEntityHelpers](https://github.com/wagyourtail/JsM
 ## getPlayers()
 *Example:* `world.getPlayers();`
 
-Returns an ArrayList of [PlayerListHelpers](https://github.com/wagyourtail/JsMacros/wiki/Translation-Classes#playerlisthelper) representing all the players on the server.
+Returns an ArrayList of [PlayerListEntryHelpers](https://github.com/wagyourtail/JsMacros/wiki/Translation-Classes#playerlistentryhelper) representing all the players on the server.
 
 ## getBlock(int, int, int)
 *Example:* `world.getBlock(0, 50, 0);`
