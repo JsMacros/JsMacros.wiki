@@ -1,11 +1,11 @@
 The Screen Class, methods are as follows:
 
-## Screen(String, Bool)
+## Screen(String, Bool) *1.0.5+*
 *Example:* `new Screen("Title", dirtBackground)`
 
 Initialize, to call this it is easiest to refer to [Hud](https://github.com/wagyourtail/JsMacros/wiki/Hud-Functions#createscreenstring-bool-105).
 
-## onInit
+## onInit *1.0.5+*
 put a js function here for initializing elements.
 *Example:* 
 ```javascript
@@ -61,7 +61,7 @@ returns the generated [TextFieldWidgetHelper](https://github.com/wagyourtail/JsM
 
 returns the [text](#subclass-text) object.
 
-## subclass text
+## subclass text *1.0.5+*
 ```javascript
 class text {
     constructor(text, x, y, color); // text is a String. x,y,color are Ints.
