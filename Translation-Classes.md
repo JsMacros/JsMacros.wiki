@@ -82,7 +82,7 @@ class PlayerListEntryHelper {
 }
 ```
 
-### ButtonWidgetHelper
+### ButtonWidgetHelper *1.0.5+*
 ```javascript
 class ButtonWidgetHelper {
     constructor(net.minecraft.client.gui.widget.ButtonWidget);
@@ -98,7 +98,7 @@ class ButtonWidgetHelper {
 }
 ```
 
-### TextFieldWidgetHelper
+### TextFieldWidgetHelper *1.0.5+*
 ```javascript
 class TextFieldWidgetHelper {
     constructor(net.minecraft.client.gui.widget.TextFieldWidget);
