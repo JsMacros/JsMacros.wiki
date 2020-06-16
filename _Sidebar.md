@@ -7,6 +7,7 @@
   * [Time](https://github.com/wagyourtail/JsMacros/wiki/Time-Functions)
   * [World](https://github.com/wagyourtail/JsMacros/wiki/World-Functions)
   * [Player](https://github.com/wagyourtail/JsMacros/wiki/Player-Functions)
+  * [Hud](https://github.com/wagyourtail/JsMacros/wiki/Hud-Functions)
 * Classes
   * [Inventory](https://github.com/wagyourtail/JsMacros/wiki/Inventory-Class)
 * Events
