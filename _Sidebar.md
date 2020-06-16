@@ -10,6 +10,7 @@
   * [Hud](https://github.com/wagyourtail/JsMacros/wiki/Hud-Functions)
 * Classes
   * [Inventory](https://github.com/wagyourtail/JsMacros/wiki/Inventory-Class)
+  * [Screen](https://github.com/wagyourtail/JsMacros/wiki/Screen-Class)
 * Events
   * [KEY](https://github.com/wagyourtail/JsMacros/wiki/Key-Event)
   * ~~[JOIN_SERVER](https://github.com/wagyourtail/JsMacros/wiki/Join-Server-Event)~~
