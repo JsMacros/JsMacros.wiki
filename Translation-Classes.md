@@ -81,3 +81,37 @@ class PlayerListEntryHelper {
     getRaw();  // returns the PlayerListEntity class that was passed in.
 }
 ```
+
+### ButtonWidgetHelper
+```javascript
+class ButtonWidgetHelper {
+    constructor(net.minecraft.client.gui.widget.ButtonWidget);
+    getX(); // returns Int.
+    getY(); // returns Int.
+    setPos(x, y);
+    getWidth(); // returns Int.
+    setWidth(width);
+    setText(message);
+    getActive(); // is the button clickable.
+    setActive(bool); // sets the button clickable
+    getRaw(); // returns the ButtonWidget
+}
+```
+
+### TextFieldWidgetHelper
+```javascript
+class TextFieldWidgetHelper {
+    constructor(net.minecraft.client.gui.widget.TextFieldWidget);
+    getX(); // returns Int.
+    getY(); // returns Int.
+    setPos(x, y);
+    getWidth(); // returns Int.
+    setWidth(width);
+    getText(); // returns String.
+    setText(str);
+    setEditableColor(rgbhex); // use a hex like 0xFF0000 for red.
+    setUneditableColor(rgbhex);
+    setEditable(); //sets whether text field is editable.
+    getRaw(); //returns a TextFieldWidget
+}
+```
