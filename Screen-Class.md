@@ -10,19 +10,19 @@ put a js function here for initializing elements.
 *Example:* 
 ```javascript
 scr.onInit = (screen_obj) => {
-    screen_obj.putButton(Math.floor(screen_obj.getWidthVal() / 2 - 100), Math.floor(screen_obj.getHeightVal() / 2 - 10), 200, 10, "Hello, World!", () => {
+    screen_obj.addButton(Math.floor(screen_obj.getWidth() / 2 - 100), Math.floor(screen_obj.getHeight() / 2 - 10), 200, 10, "Hello, World!", () => {
         chat.log("Hello, World!");
     });
 }
 ```
 
-## getWidthVal() *1.0.5+*
-*Example:* `scr.getWidthVal()`
+## getWidth() *1.0.5+*
+*Example:* `scr.getWidth()`
 
 returns the internal width of the window.
 
-## getHeightVal() *1.0.5+*
-*Example:* `scr.getWidthVal()`
+## getHeight() *1.0.5+*
+*Example:* `scr.getHeight()`
 
 returns the internal height of the window.
 
@@ -46,18 +46,18 @@ returns an `ArrayList` of [TextFieldWidgetHelpers](https://github.com/wagyourtai
 
 returns an `ArrayList` of [text](#subclass-text) elements.
 
-## putButton(Int, Int, Int, Int, String, BiConsumer) *1.0.5+*
-*Example:* `scr.putButton(x, y, width, height, "TextOnButton", (ButtonWidgetHelper, Screen) => {})`
+## addButton(Int, Int, Int, Int, String, BiConsumer) *1.0.5+*
+*Example:* `scr.addButton(x, y, width, height, "TextOnButton", (ButtonWidgetHelper, Screen) => {})`
 
 returns the generated [ButtonWidgetHelper](https://github.com/wagyourtail/JsMacros/wiki/Translation-Classes#buttonwidgethelper-105).
 
-## putTextInput(Int, Int, Int, Int, String, BiConsumer) *1.0.5+*
-*Example:* `scr.putTextInput(x, y, width, height, "Name", (ChangedValue, Screen) => {})`
+## addTextInput(Int, Int, Int, Int, String, BiConsumer) *1.0.5+*
+*Example:* `scr.addTextInput(x, y, width, height, "Name", (ChangedValue, Screen) => {})`
 
 returns the generated [TextFieldWidgetHelper](https://github.com/wagyourtail/JsMacros/wiki/Translation-Classes#textfieldwidgethelper-105).
 
-## putText(String, Int, Int) *1.0.5+*
-*Example:* `scr.putText("Text", x, y, HexColor)`
+## addText(String, Int, Int) *1.0.5+*
+*Example:* `scr.addText("Text", x, y, HexColor)`
 
 returns the [text](#subclass-text) object.
 
