@@ -44,7 +44,7 @@ returns an `ArrayList` of [TextFieldWidgetHelpers](https://github.com/wagyourtai
 ## getTexts() *1.0.5+*
 *Example:* `scr.getTexts()`
 
-returns an `ArrayList` of [text]() elements.
+returns an `ArrayList` of [text](#subclass-text) elements.
 
 ## putButton(Int, Int, Int, Int, String, BiConsumer) *1.0.5+*
 *Example:* `scr.putButton(x, y, width, height, "TextOnButton", (ButtonWidgetHelper, Screen) => console.log("Hello World"))`
@@ -59,7 +59,7 @@ returns the generated [TextFieldWidgetHelper](https://github.com/wagyourtail/JsM
 ## putText(String, Int, Int) *1.0.5+*
 *Example:* `scr.putText("Text", x, y, HexColor)`
 
-returns the [text]() object.
+returns the [text](#subclass-text) object.
 
 ## subclass text
 ```javascript
