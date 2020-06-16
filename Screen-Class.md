@@ -7,7 +7,8 @@ Initialize, to call this it is easiest to refer to [Hud](https://github.com/wagy
 
 ## onInit
 put a js function here for initializing elements.
-*Example:* ```javascript
+*Example:* 
+```javascript
 scr.onInit = (screen_obj) => {
     screen_obj.putButton(Math.floor(screen_obj.getWidthVal() / 2 - 100), Math.floor(screen_obj.getHeightVal() / 2 - 10), 200, 10, "Hello, World!", () => {
         chat.log("Hello, World!");
