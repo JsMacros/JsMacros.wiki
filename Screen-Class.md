@@ -47,12 +47,12 @@ returns an `ArrayList` of [TextFieldWidgetHelpers](https://github.com/wagyourtai
 returns an `ArrayList` of [text](#subclass-text) elements.
 
 ## putButton(Int, Int, Int, Int, String, BiConsumer) *1.0.5+*
-*Example:* `scr.putButton(x, y, width, height, "TextOnButton", (ButtonWidgetHelper, Screen) => console.log("Hello World"))`
+*Example:* `scr.putButton(x, y, width, height, "TextOnButton", (ButtonWidgetHelper, Screen) => {})`
 
 returns the generated [ButtonWidgetHelper](https://github.com/wagyourtail/JsMacros/wiki/Translation-Classes#buttonwidgethelper-105).
 
 ## putTextInput(Int, Int, Int, Int, String, BiConsumer) *1.0.5+*
-*Example:* `scr.putTextInput(x, y, width, height, "Name", (ChangedValue, Screen) => console.log('input changed to: "' + ChangedValue + '"'))`
+*Example:* `scr.putTextInput(x, y, width, height, "Name", (ChangedValue, Screen) => {})`
 
 returns the generated [TextFieldWidgetHelper](https://github.com/wagyourtail/JsMacros/wiki/Translation-Classes#textfieldwidgethelper-105).
 
