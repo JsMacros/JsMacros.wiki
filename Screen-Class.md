@@ -68,4 +68,5 @@ class text {
     setPos(x, y);
     setText(String text);
     getWidth() // text length.
-}```
+}
+```
