@@ -51,15 +51,30 @@ returns an `ArrayList` of [text](#subclass-text) elements.
 
 returns the generated [ButtonWidgetHelper](https://github.com/wagyourtail/JsMacros/wiki/Translation-Classes#buttonwidgethelper-105).
 
+## removeButton(ButtonWidgetHelper) *1.0.5+*
+*Example:* `scr.removeButton(btn)`
+
+removes a [ButtonWidgetHelper](https://github.com/wagyourtail/JsMacros/wiki/Translation-Classes#buttonwidgethelper-105) from the screen.
+
 ## addTextInput(Int, Int, Int, Int, String, BiConsumer) *1.0.5+*
 *Example:* `scr.addTextInput(x, y, width, height, "Name", (ChangedValue, Screen) => {})`
 
 returns the generated [TextFieldWidgetHelper](https://github.com/wagyourtail/JsMacros/wiki/Translation-Classes#textfieldwidgethelper-105).
 
+## removeTextInput(TextFieldWidgetHelper) *1.0.5+*
+*Example:* `scr.removeTextInput(inp)`
+
+removes a [TextFieldWidgetHelper](https://github.com/wagyourtail/JsMacros/wiki/Translation-Classes#textfieldwidgethelper-105) from the screen.
+
 ## addText(String, Int, Int) *1.0.5+*
 *Example:* `scr.addText("Text", x, y, HexColor)`
 
 returns the [text](#subclass-text) object.
+
+## removeText(Screen$text) *1.0.5+*
+*Example:* `scr.removeButton(t)`
+
+removes a [text](#subclass-text) element from the screen.
 
 ## subclass text *1.0.5+*
 ```javascript
