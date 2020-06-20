@@ -44,7 +44,7 @@ returns an `ArrayList` of [TextFieldWidgetHelpers](https://github.com/wagyourtai
 ## getTexts() *1.0.5+*
 *Example:* `scr.getTexts()`
 
-returns an `ArrayList` of [text](#subclass-text) elements.
+returns an `ArrayList` of [text](#subclass-text-105) elements.
 
 ## addButton(Int, Int, Int, Int, String, BiConsumer) *1.0.5+*
 *Example:* `scr.addButton(x, y, width, height, "TextOnButton", (ButtonWidgetHelper, Screen) => {})`
@@ -66,15 +66,15 @@ returns the generated [TextFieldWidgetHelper](https://github.com/wagyourtail/JsM
 
 removes a [TextFieldWidgetHelper](https://github.com/wagyourtail/JsMacros/wiki/Translation-Classes#textfieldwidgethelper-105) from the screen.
 
-## addText(String, Int, Int, Bool) *1.0.5+*
+## addText(String, Int, Int, Int, Bool) *1.0.5+*
 *Example:* `scr.addText("Text", x, y, argbHex, shadow)`
 
-returns the [text](#subclass-text) object.
+returns the [text](#subclass-text-105) object.
 
 ## removeText(Screen$text) *1.0.5+*
-*Example:* `scr.removeButton(t)`
+*Example:* `scr.removeText(t)`
 
-removes a [text](#subclass-text) element from the screen.
+removes a [text](#subclass-text-105) element from the screen.
 
 ## subclass text *1.0.5+*
 ```javascript
