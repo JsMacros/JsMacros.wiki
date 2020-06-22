@@ -13,34 +13,59 @@ opens the screen you generated with `createScreen()` and the class's internal fu
 ## createDraw2D() *1.0.5+*
 `createOverlay()` in 1.0.5
 
-*Example:* `hud.createScreen()`
+*Example:* `hud.createDraw2D()`
 
 creates an [Draw2D](https://github.com/wagyourtail/JsMacros/wiki/Draw2D-Class) class
 
 ## registerDraw2D(Draw2D) *1.0.5+*
 `registerOverlay(Draw2D)` in 1.0.5
 
-*Example:* `hud.registerOverlay(overlay)`
+*Example:* `hud.registerDraw2D(overlay)`
 
 registers an overlay to be rendered.
 
 ## unregisterDraw2D(Draw2D) *1.0.5+*
 `unregisterOverlay(Draw2D)` in 1.0.5
 
-*Example:* `hud.unregisterOverlay(overlay)`
+*Example:* `hud.unregisterDraw2D(overlay)`
 
 removes a registered overlay.
 
 ## listDraw2Ds() *1.0.5+*
 `listOverlays()` in 1.0.5
 
-*Example:* `hud.listOverlays()`
+*Example:* `hud.listDraw2Ds()`
 
-returns an `ArrayList<OverlayHud>` of the registered overlays.
+returns an `ArrayList<Draw2D>` of the registered overlays.
 
 ## clearDraw2Ds() *1.0.5+*
 `clearOverlays()` in 1.0.5
 
-*Example:* `hud.clearOverlays()`
+*Example:* `hud.clearDraw2Ds()`
+
+removes all registered overlays.
+
+## createDraw3D() *1.0.6+*
+*Example:* `hud.createDraw3D()`
+
+creates an [Draw3D](https://github.com/wagyourtail/JsMacros/wiki/Draw3D-Class) class
+
+## registerDraw3D(Draw3D) *1.0.6+*
+*Example:* `hud.registerDraw3D(overlay)`
+
+registers an overlay to be rendered.
+
+## unregisterDraw3D(Draw3D) *1.0.6+*
+*Example:* `hud.unregisterOverlay(overlay)`
+
+removes a registered overlay.
+
+## listDraw3Ds() *1.0.6+*
+*Example:* `hud.listDraw3Ds()`
+
+returns an `ArrayList<Draw3D>` of the registered overlays.
+
+## clearDraw3Ds() *1.0.6+*
+*Example:* `hud.clearDraw3Ds()`
 
 removes all registered overlays.
