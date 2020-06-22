@@ -46,17 +46,17 @@ returns an `ArrayList` of [item](#subclass-item-105) elements.
 
 returns the [text](#subclass-text-105) object.
 
-## removeText(OverlayHud$text) *1.0.5+*
+## removeText(Draw2D$text) *1.0.5+*
 *Example:* `overlay.removeText(t)`
 
-removes a [text](#subclass-text) element from the screen.
+removes a [text](#subclass-text-105) element from the screen.
 
 ## addRect(Int, Int, Int, Int, Int) *1.0.5+*
 *Example:* `overlay.addRect(x1, y1, x2, y2, argbHex)`
 
 returns the [rect](#subclass-rect-105) object.
 
-## removeRect(OverlayHud$rect) *1.0.5+*
+## removeRect(Draw2D$rect) *1.0.5+*
 *Example:* `overlay.removeRect(r)`
 
 removes a [rect](#subclass-rect-105) element from the screen.
@@ -71,7 +71,7 @@ returns the [item](#subclass-item-105) object.
 
 returns the [item](#subclass-item-105) object.
 
-## removeItem(OverlayHud$item) *1.0.5+*
+## removeItem(Draw2D$item) *1.0.5+*
 *Example:* `overlay.removeItem(i)`
 
 removes an [item](#subclass-item-105) element from the screen.
