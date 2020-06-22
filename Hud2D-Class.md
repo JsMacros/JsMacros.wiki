@@ -1,7 +1,9 @@
-The OverlayHud Class, methods are as follows:
+The Hud2D Class, methods are as follows:
 
-## OverlayHud() *1.0.5+*
-*Example:* `new OverlayHud()`
+this is OverlayHud in 1.0.5
+
+## Hud2D() *1.0.5+*
+*Example:* `new Hud2D()`
 
 Initialize, to call this it is easiest to refer to [Hud](https://github.com/wagyourtail/JsMacros/wiki/Hud-Functions#createoverlay-105).
 
@@ -9,8 +11,8 @@ Initialize, to call this it is easiest to refer to [Hud](https://github.com/wagy
 put a js function here for initializing elements.
 *Example:* 
 ```javascript
-overlay.onInit = (overlay_obj) => {
-    overlay_obj.addText("hello, world!", 0, 0, 0xFFFFFFFF, true);
+hud.onInit = (hud_obj) => {
+    hud_obj.addText("hello, world!", 0, 0, 0xFFFFFFFF, true);
 }
 ```
 
