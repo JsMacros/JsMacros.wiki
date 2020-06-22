@@ -1,11 +1,11 @@
-The Hud2D Class, methods are as follows:
+The Draw2D Class, methods are as follows:
 
 this is OverlayHud in 1.0.5
 
-## Hud2D() *1.0.5+*
-*Example:* `new Hud2D()`
+## Draw2D() *1.0.5+*
+*Example:* `new Draw2D()`
 
-Initialize, to call this it is easiest to refer to [Hud](https://github.com/wagyourtail/JsMacros/wiki/Hud-Functions#createoverlay-105).
+Initialize, to call this it is easiest to refer to [Hud](https://github.com/wagyourtail/JsMacros/wiki/Hud-Functions#createdraw2d-105).
 
 ## onInit *1.0.5+*
 put a js function here for initializing elements.
