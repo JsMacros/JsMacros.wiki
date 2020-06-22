@@ -11,7 +11,7 @@
 * Classes
   * [Inventory](https://github.com/wagyourtail/JsMacros/wiki/Inventory-Class)
   * [Screen](https://github.com/wagyourtail/JsMacros/wiki/Screen-Class)
-  * [OverlayHud](https://github.com/wagyourtail/JsMacros/wiki/OverlayHud-Class)
+  * [Hud2D](https://github.com/wagyourtail/JsMacros/wiki/Hud2D-Class)
 * Events
   * [KEY](https://github.com/wagyourtail/JsMacros/wiki/Key-Event)
   * ~~[JOIN_SERVER](https://github.com/wagyourtail/JsMacros/wiki/Join-Server-Event)~~
