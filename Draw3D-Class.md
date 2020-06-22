@@ -3,7 +3,7 @@ The Draw3D Class, methods are as follows:
 ## Draw3D() *1.0.6+*
 *Example:* `new Draw3D()`
 
-Initialize, to call this it is easiest to refer to [Hud](https://github.com/wagyourtail/JsMacros/wiki/Hud-Functions#createdraw3d-105).
+Initialize, to call this it is easiest to refer to [Hud](https://github.com/wagyourtail/JsMacros/wiki/Hud-Functions#createdraw3d-106).
 
 ## addBox(Double, Double, Double, Double, Double, Double, Int, Int, Bool) *1.0.6+*
 *Example:* `overlay.addBox(x1, y1, z1, x2, y2, z2, color, fillcolor, True)`
