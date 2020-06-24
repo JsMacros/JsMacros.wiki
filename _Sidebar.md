@@ -15,12 +15,12 @@
   * [Draw3D](https://github.com/wagyourtail/JsMacros/wiki/Draw3D-Class)
 * Events
   * [KEY](https://github.com/wagyourtail/JsMacros/wiki/Key-Event)
-  * ~~[JOIN_SERVER](https://github.com/wagyourtail/JsMacros/wiki/Join-Server-Event)~~
-  * ~~[SEND_MESSAGE](https://github.com/wagyourtail/JsMacros/wiki/Send-Message-Event)~~
-  * ~~[RECV_MESSAGE](https://github.com/wagyourtail/JsMacros/wiki/Recieve-Message-Event)~~
-  * ~~[TICK](https://github.com/wagyourtail/JsMacros/wiki/Tick-Event)~~
-  * ~~[AIR_CHANGE](https://github.com/wagyourtail/JsMacros/wiki/Air-Change-Event)~~
-  * ~~[DAMAGE](https://github.com/wagyourtail/JsMacros/wiki/Damage-Event)~~
-  * ~~[DEATH](https://github.com/wagyourtail/JsMacros/wiki/Death-Event)~~
-  * ~~[ITEM_DAMAGE](https://github.com/wagyourtail/JsMacros/wiki/Item-Damage-Event)~~
+  * [JOIN_SERVER](https://github.com/wagyourtail/JsMacros/wiki/Join-Server-Event)
+  * [SEND_MESSAGE](https://github.com/wagyourtail/JsMacros/wiki/Send-Message-Event)
+  * [RECV_MESSAGE](https://github.com/wagyourtail/JsMacros/wiki/Recieve-Message-Event)
+  * [TICK](https://github.com/wagyourtail/JsMacros/wiki/Tick-Event)
+  * [AIR_CHANGE](https://github.com/wagyourtail/JsMacros/wiki/Air-Change-Event)
+  * [DAMAGE](https://github.com/wagyourtail/JsMacros/wiki/Damage-Event)
+  * [DEATH](https://github.com/wagyourtail/JsMacros/wiki/Death-Event)
+  * [ITEM_DAMAGE](https://github.com/wagyourtail/JsMacros/wiki/Item-Damage-Event)
 * [Translation Classes](https://github.com/wagyourtail/JsMacros/wiki/Translation-Classes)
