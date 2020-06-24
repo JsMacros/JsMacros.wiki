@@ -1,7 +1,7 @@
 [Home](https://github.com/wagyourtail/JsMacros/wiki)
 * [Globals](https://github.com/wagyourtail/JsMacros/wiki/Globals)
-  * [global](https://github.com/wagyourtail/JsMacros/wiki/global)
 * Functions
+  * [Global](https://github.com/wagyourtail/JsMacros/wiki/global)
   * [JsMacros](https://github.com/wagyourtail/JsMacros/wiki/JsMacros-Functions)
   * [Chat](https://github.com/wagyourtail/JsMacros/wiki/Chat-Functions)
   * [Keybind](https://github.com/wagyourtail/JsMacros/wiki/Keybind-Functions)
