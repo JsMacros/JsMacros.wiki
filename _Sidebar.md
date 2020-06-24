@@ -1,5 +1,5 @@
 [Home](https://github.com/wagyourtail/JsMacros/wiki)
-* Globals
+* [Globals](https://github.com/wagyourtail/JsMacros/wiki/Globals)
   * [global](https://github.com/wagyourtail/JsMacros/wiki/global)
 * Functions
   * [JsMacros](https://github.com/wagyourtail/JsMacros/wiki/JsMacros-Functions)
