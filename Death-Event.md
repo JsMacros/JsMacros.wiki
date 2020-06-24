@@ -1,0 +1,1 @@
+This event is fired when the client player dies.
