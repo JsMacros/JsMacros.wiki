@@ -115,3 +115,14 @@ class TextFieldWidgetHelper {
     getRaw(); //returns a TextFieldWidget
 }
 ```
+
+### TextHelper *1.0.8+*
+```javascript
+    constructor(net.minecraft.text.Text)
+    constructor(String)
+    replaceFromJson(String) //replace the inner net.minecraft.text.Text with a new one from the json string.
+    replaceFromString(String) //replace the inner net.minecraft.text.Text with a new LiteralText(String)
+    toJson() // json representation of the text element.
+    toString() // inner string representation of the text element.
+    getRaw() // returns the net.minecraft.text.Text
+```
