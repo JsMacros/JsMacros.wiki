@@ -5,7 +5,7 @@ The Inventory Class, methods are as follows:
 
 clicks a slot with a mouse button.
 
-## dragClick(Integer[], int)
+## dragClick(int[], int)
 *Example:* `inv.dragClick([slot1,slot2,slot3], mouse_button)`
 
 does a drag-click with a mouse button. (the slots don't have to be in order or even adjacent, but when vanilla minecraft calls the underlying function they're always sorted...)
