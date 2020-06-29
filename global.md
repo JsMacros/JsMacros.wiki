@@ -1,20 +1,25 @@
+## *1.0.9+*
+`global` been re-named to `globalvars` for compatibility with python.
+
 ## *1.0.4+*
-Globals has been changed to a class for easier interactions between js and java. *examples*: `global.putInt(a, b);`, `global.getInt(a);`
+Globals has been changed to a class for easier interactions between js and java. *examples*: `globalvars.putInt(a, b);`, `globalvars.getInt(a);`
 
 Here's a JS representation:
 ```javascript
-class global {
+class globalvars {
     putInt(varname, int);
     putString(varname, string);
     putFloat(varname, float);
+    putDouble(varname, double); //1.0.8+
 
-    getType(varname); // returns: "Int", "String", "Float" or null;
+    getType(varname); // returns: "Int", "String", "Float", "Double" or null;
 
     // if the type is wrong these will return null;
     getInt(varname);
     getString(varname);
     getFloat(varname);
-    
+    getDouble(varname); //1.0.8+
+
     getRaw(); // returns the raw HashMap<String, Object>;
 }
 ```
