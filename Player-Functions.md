@@ -10,6 +10,11 @@ returns an instance of the [Inventory](https://github.com/wagyourtail/JsMacros/w
 
 returns an instance of the [ClientPlayerEntityHelper](https://github.com/wagyourtail/JsMacros/wiki/Translation-Classes#clientplayerentityhelper) class
 
+## getGameMode() *1.0.9+*
+*Example:* `player.getGameMode()`
+
+returns the player's game mode as a string.
+
 ## rayTraceBlock(Int, Bool) *1.0.5+*
 *Example:* `player.rayTraceBlock(distance, see_fluid)`
 
