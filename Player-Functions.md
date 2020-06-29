@@ -8,7 +8,7 @@ returns an instance of the [Inventory](https://github.com/wagyourtail/JsMacros/w
 ## getPlayer() *1.0.3+*
 *Example:* `player.getPlayer()`
 
-returns an instance of the [ClientPlayerEntityHelper](https://github.com/wagyourtail/JsMacros/wiki/Translation-Classes#clientplayerentityhelper_103) class
+returns an instance of the [ClientPlayerEntityHelper](https://github.com/wagyourtail/JsMacros/wiki/Translation-Classes#clientplayerentityhelper-103) class
 
 ## getGameMode() *1.0.9+*
 *Example:* `player.getGameMode()`
