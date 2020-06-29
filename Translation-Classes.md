@@ -40,6 +40,7 @@ class PlayerEntityHelper extends EntityHelper {
 ```javascript
 class ClientPlayerEntityHelper extends PlayerEntityHelper {
     constructor(net.minecraft.client.network.ClientPlayerEntity);
+    lookAt(pitch, yaw);
     getRaw();
 }
 ```
