@@ -120,7 +120,7 @@ class TextFieldWidgetHelper {
 ### TextHelper *1.0.8+*
 ```javascript
     constructor(net.minecraft.text.Text)
-    constructor(String)
+    constructor(String) //json content
     replaceFromJson(String) //replace the inner net.minecraft.text.Text with a new one from the json string.
     replaceFromString(String) //replace the inner net.minecraft.text.Text with a new LiteralText(String)
     toJson() // json representation of the text element.
