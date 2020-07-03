@@ -24,4 +24,5 @@
   * [DAMAGE](https://github.com/wagyourtail/JsMacros/wiki/Damage-Event)
   * [DEATH](https://github.com/wagyourtail/JsMacros/wiki/Death-Event)
   * [ITEM_DAMAGE](https://github.com/wagyourtail/JsMacros/wiki/Item-Damage-Event)
+  * [HUNGER_CHANGE](https://github.com/wagyourtail/JsMacros/wiki/Hunger-Change-Event)
 * [Translation Classes](https://github.com/wagyourtail/JsMacros/wiki/Translation-Classes)
