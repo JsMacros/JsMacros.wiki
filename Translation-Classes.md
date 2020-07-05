@@ -41,6 +41,7 @@ class PlayerEntityHelper extends EntityHelper {
 class ClientPlayerEntityHelper extends PlayerEntityHelper {
     constructor(net.minecraft.client.network.ClientPlayerEntity);
     lookAt(pitch, yaw); //1.0.8+
+    getFoodLevel() //1.1.2+
     getRaw();
 }
 ```
