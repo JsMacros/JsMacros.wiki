@@ -20,3 +20,13 @@ Returns a [BlockDataHelper](https://github.com/wagyourtail/JsMacros/wiki/Transla
 *Example:* `world.getEntities();`
 
 Returns an ArrayList of [EntityHelpers](https://github.com/wagyourtail/JsMacros/wiki/Translation-Classes#entityhelper) representing every entity within the player's render distance.
+
+## getSkyLight(Int, Int, Int) *1.1.2+*
+*Example:* `world.getSkyLight(x, y, z)`
+
+returns sky light level of block
+
+## getBlockLight(Int, Int, Int) *1.1.2+*
+*Example:* `world.getBlockLight(x, y, z)`
+
+returns block light level of block
