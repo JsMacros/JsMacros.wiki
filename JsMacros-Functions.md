@@ -13,4 +13,19 @@ returns the currently used `xyz.wagyourtail.jsmacros.config.ConfigManager` class
 ## getRunningThreads() *1.0.5+*
 *Example:* `jsmacros.getRunningThreads()`
 
-returns a `Map<RawMacro, ArrayList<Thread>>`.
+returns a `Map<RawMacro, ArrayList<RunScript$thread>>`.
+
+RunScript$thread looks like
+```javascript
+class thread {
+    t, //Thread
+    m, //RawMacro
+    startTime, //Long
+}
+```
+
+## mcVersion() *1.1.2+*
+*Example:* `jsmacros.mcVersion()`
+
+returns a string of the Minecraft Version.
+
