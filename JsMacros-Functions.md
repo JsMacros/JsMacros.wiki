@@ -15,6 +15,7 @@ returns the currently used `xyz.wagyourtail.jsmacros.config.ConfigManager` class
 
 returns a `Map<RawMacro, ArrayList<RunScript$thread>>`.
   * pre-1.1.2 `Thread` instead of `RunScript$thread`
+
 RunScript$thread looks like
 ```javascript
 class thread {
