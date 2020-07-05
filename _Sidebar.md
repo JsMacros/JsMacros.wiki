@@ -25,4 +25,7 @@
   * [DEATH](https://github.com/wagyourtail/JsMacros/wiki/Death-Event)
   * [ITEM_DAMAGE](https://github.com/wagyourtail/JsMacros/wiki/Item-Damage-Event)
   * [HUNGER_CHANGE](https://github.com/wagyourtail/JsMacros/wiki/Hunger-Change-Event)
+  * [DIMENSION_CHANGE](https://github.com/wagyourtail/JsMacros/wiki/Dimension-Change-Event)
+  * [SOUND](https://github.com/wagyourtail/JsMacros/wiki/Sound-Event)
+  * [OPEN_SCREEN](https://github.com/wagyourtail/JsMacros/wiki/Open-Screen-Event)
 * [Translation Classes](https://github.com/wagyourtail/JsMacros/wiki/Translation-Classes)
