@@ -1,5 +1,5 @@
 **1.1.2+**
 
-This event is fired whenever an item damage changes (and a few extra times but I can't figure out why).
+args:
 
 * **foodLevel:** int foodLevel value.
