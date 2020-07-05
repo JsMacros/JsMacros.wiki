@@ -69,3 +69,13 @@ returns an `ArrayList<Draw3D>` of the registered overlays.
 *Example:* `hud.clearDraw3Ds()`
 
 removes all registered overlays.
+
+## getOpenScreen() *1.1.2+*
+*Example:* `hud.getOpenScreen()`
+
+returns the string name of the current screen, or null if null.
+
+## isContainer() *1.1.2+*
+*Example:* `hud.isContainer()`
+
+returns true if the currently open screen is a container.
