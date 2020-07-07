@@ -10,6 +10,16 @@ returns an instance of the [Screen](https://github.com/wagyourtail/JsMacros/wiki
 
 opens the screen you generated with `createScreen()` and the class's internal functions.
 
+## getOpenScreen() *1.1.2+*
+*Example:* `hud.getOpenScreen()`
+
+returns a string representation of the open screen type.
+
+## isContainer() *1.1.2+*
+*Example:* `hud.isContainer()`
+
+returns a boolean, true if the open screen is an inventory screen.
+
 ## createDraw2D() *1.0.5+*
 `createOverlay()` in 1.0.5
 
