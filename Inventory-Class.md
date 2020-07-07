@@ -1,5 +1,10 @@
 The Inventory Class, methods are as follows:
 
+## getType() *1.1.3+*
+*Example:* `inv.getType()`
+
+returns a string representation of the inventory type.
+
 ## getMap() *1.1.3+*
 *Example:* `inv.getMap()`
 
