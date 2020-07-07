@@ -1,14 +1,15 @@
 the chat functions are:
 
-## log(String)
-*Example:* `chat.log("Hello World!");`
+## log(TextHelper) *1.1.3*
+*Example:* `chat.log(text);`
 
-This logs a string to the client chat in game.
+sends the raw of `TextHelper` to the in game chat.
 
 ## log(Object) *1.1.3+*
+* `before 1.1.3` was `log(String)` and didn't automatically do type-coersion.
 *Example:* `chat.log(1);`
 
-calls `log(String)` using `.toString()` on the input.
+This logs a string to the client chat in game. using `.toString()` on the input.
 
 ## say(String)
 *Example:* `chat.say("Hello World!");`
