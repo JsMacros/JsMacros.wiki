@@ -10,15 +10,16 @@ returns an instance of the [Screen](https://github.com/wagyourtail/JsMacros/wiki
 
 opens the screen you generated with `createScreen()` and the class's internal functions.
 
+
 ## getOpenScreen() *1.1.2+*
 *Example:* `hud.getOpenScreen()`
 
-returns a string representation of the open screen type.
+returns the string name of the current screen, or null if null.
 
 ## isContainer() *1.1.2+*
 *Example:* `hud.isContainer()`
 
-returns a boolean, true if the open screen is an inventory screen.
+returns true if the currently open screen is a container.
 
 ## createDraw2D() *1.0.5+*
 `createOverlay()` in 1.0.5
@@ -79,16 +80,6 @@ returns an `ArrayList<Draw3D>` of the registered overlays.
 *Example:* `hud.clearDraw3Ds()`
 
 removes all registered overlays.
-
-## getOpenScreen() *1.1.2+*
-*Example:* `hud.getOpenScreen()`
-
-returns the string name of the current screen, or null if null.
-
-## isContainer() *1.1.2+*
-*Example:* `hud.isContainer()`
-
-returns true if the currently open screen is a container.
 
 ## getMouseX() *1.1.3+*
 *Example:* `hud.getMouseX()`
