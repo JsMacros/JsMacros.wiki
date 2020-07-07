@@ -79,3 +79,13 @@ returns the string name of the current screen, or null if null.
 *Example:* `hud.isContainer()`
 
 returns true if the currently open screen is a container.
+
+## getMouseX() *1.1.3+*
+*Example:* `hud.getMouseX()`
+
+returns the x coord of the mouse.
+
+## getMouseY() *1.1.3+*
+*Example:* `hud.getMouseY()`
+
+returns the y coord of the mouse.
