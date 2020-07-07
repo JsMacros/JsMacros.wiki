@@ -1,5 +1,16 @@
 The Inventory Class, methods are as follows:
 
+## getMap() *1.1.3+*
+*Example:* `inv.getMap()`
+
+returns a `HashMap<String, int[]>` of the inventory mappings different depending on the type of open container/inventory (ie. *python so i can make it smaller*):
+```python
+{
+    main: range(0, 27),
+    hotbar: range(27, 37)
+}
+```
+
 ## click(int, int)
 *Example:* `inv.click(slot_number, mouse_button)`
 
