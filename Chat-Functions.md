@@ -7,6 +7,7 @@ sends the raw of `TextHelper` to the in game chat.
 
 ## log(Object) *1.1.3+*
 * `before 1.1.3` was `log(String)` and didn't automatically do type-coersion.
+
 *Example:* `chat.log(1);`
 
 This logs a string to the client chat in game. using `.toString()` on the input.
