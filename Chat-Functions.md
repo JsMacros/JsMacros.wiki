@@ -5,6 +5,10 @@ the chat functions are:
 
 This logs a string to the client chat in game.
 
+## log(Object)
+*Example:* `chat.log(1);`
+
+calls `log(String)` using `.toString()` on the input.
 
 ## say(String)
 *Example:* `chat.say("Hello World!");`
