@@ -16,6 +16,11 @@ returns a `HashMap<String, int[]>` of the inventory mappings different depending
 
 returns the id of the slot under the mouse.
 
+## getLocation(int) *1.1.3+*
+*Example:* `inv.getLocation(slot)`
+
+returns the part of the mapping the slot is in.
+
 ## click(int, int)
 *Example:* `inv.click(slot_number, mouse_button)`
 
