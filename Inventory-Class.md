@@ -11,6 +11,11 @@ returns a `HashMap<String, int[]>` of the inventory mappings different depending
 }
 ```
 
+## getSlotUnderMouse() *1.1.3+*
+*Example:* `inv.getSlotUnderMouse()`
+
+returns the id of the slot under the mouse.
+
 ## click(int, int)
 *Example:* `inv.click(slot_number, mouse_button)`
 
