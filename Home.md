@@ -19,7 +19,7 @@ class jc(Consumer):
 ```
 
 ### *1.1.4+*
-in version 1.1.4 we will be switching from `Jython` to `JEP` for more modern and complete python support. how `JEP` works is it calls out to the python install on your computer (so you'll need to install python). you'll need to `pip install jep` in order to make this work, and `JEP` requires you to set the `JAVA_HOME` environment variable to the JDK as well as making sure you've got you operating systems c++ build tools (install [visual c++ build tools](https://visualstudio.microsoft.com/visual-cpp-build-tools/) with some of the optional stuff for windows).
+in version 1.1.4 we will be switching from `Jython` to `JEP` for more modern and complete python support. how `JEP` works is it calls out to the python install on your computer (so you'll need to install python). you'll need to `pip install jep` in order to make this work, and `JEP` requires you to set the `JAVA_HOME` environment variable to the JDK as well as making sure you've got you operating systems c++ build tools (install [visual c++ build tools](https://visualstudio.microsoft.com/visual-cpp-build-tools/) and ensure the latest versions of MSVCv142 - VS 2019 C++ x64/x86 build tools and Windows 10 SDK are checked. for windows).
 
 this may seem like a lot of work, but while `Jython` only supports python 2.7, `JEP` is compatible with the latest version of python.
 see [the git page](https://github.com/ninia/jep) or [the PIP page](https://pypi.org/project/jep/) for more info.
