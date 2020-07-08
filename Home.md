@@ -17,3 +17,11 @@ class jc(Consumer):
     def __init__(self, fn):
         self.accept=fn
 ```
+
+### *1.1.4+*
+in version 1.1.4 we will be switching from `Jython` to `JEP` for more modern and complete python support. how `JEP` works is it calls out to the python install on your computer (so you'll need to install python). you'll need to `pip install jep` in order to make this work, and `JEP` requires you to set the `JAVA_HOME` environment variable to the JDK as well as making sure you've got you operating systems c++ build tools (install the c++ desktop part of visual studio on windows or [visual c++ build tools](https://visualstudio.microsoft.com/visual-cpp-build-tools/)).
+
+this may seem like a lot of work, but while `Jython` only supports python 2.7, `JEP` is compatible with the latest version of python.
+see [the git page](https://github.com/ninia/jep) or [the PIP page](https://pypi.org/project/jep/) for more info.
+
+also `JEP` works the same way as `Jython` for interactions with java objects so your scripts should migrate.
