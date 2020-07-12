@@ -35,3 +35,18 @@ returns sky light level of block
 *Example:* `world.getBlockLight(x, y, z)`
 
 returns block light level of block
+
+## getBiome() *1.1.5+*
+*Example:* `world.getBiome();`
+
+returns the current biome.
+
+## getTime() *1.1.5+*
+*Example:* `world.getTime();`
+
+returns the current time.
+
+## getTimeOfDay() *1.1.5+*
+*Example:* `world.getTimeOfDay();`
+
+returns the current time of day.
