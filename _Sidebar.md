@@ -32,4 +32,5 @@
   * [PLAYER_JOIN](https://github.com/wagyourtail/JsMacros/wiki/Player-Join-Event)
   * [PLAYER_LEAVE](https://github.com/wagyourtail/JsMacros/wiki/Player-Leave-Event)
   * [TITLE](https://github.com/wagyourtail/JsMacros/wiki/Title-Event)
+  * [HELD_ITEM](https://github.com/wagyourtail/JsMacros/wiki/Held-Item-Event)
 * [Translation Classes](https://github.com/wagyourtail/JsMacros/wiki/Translation-Classes)
