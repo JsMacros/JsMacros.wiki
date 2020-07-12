@@ -28,4 +28,8 @@
   * [DIMENSION_CHANGE](https://github.com/wagyourtail/JsMacros/wiki/Dimension-Change-Event)
   * [SOUND](https://github.com/wagyourtail/JsMacros/wiki/Sound-Event)
   * [OPEN_SCREEN](https://github.com/wagyourtail/JsMacros/wiki/Open-Screen-Event)
+  * [DISCONNECT](https://github.com/wagyourtail/JsMacros/wiki/Disconnect-Event)
+  * [PLAYER_JOIN](https://github.com/wagyourtail/JsMacros/wiki/Player-Join-Event)
+  * [PLAYER_LEAVE](https://github.com/wagyourtail/JsMacros/wiki/Player-Leave-Event)
+  * [TITLE](https://github.com/wagyourtail/JsMacros/wiki/Title-Event)
 * [Translation Classes](https://github.com/wagyourtail/JsMacros/wiki/Translation-Classes)
