@@ -73,6 +73,8 @@ class ItemStackHelper {
     getMaxCount();  // returns an Int.
     getItemID();    // returns a String.
     getCreativeTab(); // 1.1.3+ returns a String.
+    getNBT();       // 1.1.6+ returns string. 
+    isEmpty();      // returns a boolean.
     getRaw();       // returns the ItemStack class that was passed in.
 }
 ```
