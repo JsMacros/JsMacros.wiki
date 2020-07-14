@@ -5,6 +5,11 @@ the keybind functions are:
 
 Presses/Depresses a key.
 
+## isKeyPressed(String) *1.1.6+*
+*Example:* `keybind.isKeyPressed("key.keyboard.w");`
+
+returns a boolean, `True` if the key is pressed.
+
 ## getKeyCode(String)
 *Example:* `keybind.getKeyCode("key.keyboard.w");`
 
