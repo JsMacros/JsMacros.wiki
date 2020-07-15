@@ -44,6 +44,10 @@ class ClientPlayerEntityHelper extends PlayerEntityHelper {
     getFoodLevel() //1.1.2+
     getMainHand() //1.1.5+
     getOffHand() //1.1.5+
+    getHeadArmor() //1.1.6+
+    getChestArmor() //1.1.6+
+    getLegArmor() //1.1.6+
+    getFootArmor() //1.1.6+
     getRaw();
 }
 ```
