@@ -141,3 +141,19 @@ class TextFieldWidgetHelper {
     toString() // inner string representation of the text element.
     getRaw() // returns the net.minecraft.text.Text
 ```
+
+## OptionsHelper *1.1.7+*
+```javascript
+    constructor(net.minecraft.client.options.GameOptions);
+    getCloudMode() // int 0:OFF 2:FANCY
+    setCloudMode(int)
+    getGraphicsMode() // int 0: FAST 2:FABULOUS
+    setGraphicsMode(int)
+    getResourcePacks() // arraylist. I don't currently had a add/remove function...
+    isRightHanded() // boolean
+    setRightHanded(bool)
+    getFov() // double
+    setFov(doub)
+    getRenderDistance() //int
+    setRenderDistance(int)
+```
