@@ -14,7 +14,7 @@ class BlockDataHelper {
      getId();             // returns a String.
      getName();           // returns a String.
      getNBT();            // returns a HashMap.
-     getBlockState() // 1.1.7+
+     getBlockState() // 1.1.7+ returns a HashMap.
      getRawBlock();       // returns the Block class that was passed in.
      getRawBlockEntity(); // returns the BlockEntity class that was passed in.
 }
