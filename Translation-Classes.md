@@ -7,7 +7,8 @@ I've written these docs in JavaScript, and haven't implemented functions because
 ### BlockDataHelper
 ```javascript
 class BlockDataHelper {
-     constructor(net.minecraft.block.BlockState, net.minecraft.block.entity.BlockEntity, net.minecraft.util.math.BlockPos);
+     constructor(net.minecraft.block.BlockState, net.minecraft.block.entity.BlockEntity, net.minecraft.util.math.BlockPos); //1.1.7+
+     constructor(net.minecraft.block.Block, net.minecraft.block.entity.BlockEntity) // pre 1.1.7
      getX() // 1.1.7+
      getY() // 1.1.7+
      getZ() // 1.1.7+
