@@ -34,3 +34,8 @@ returns a string of the Minecraft Version.
 *Example:* `jsmacros.runScript("./test.js", (err) => {console.log(err);});`
 
 runs a script completely independent of the current script. callback not neccecairy, but could be useful.
+
+## getGameOptions()
+*Example:* `jsmacros.getGameOptions()`
+
+returns an [OptionsHelper](https://github.com/wagyourtail/JsMacros/wiki/Translation-Classes#optionshelper-117)
