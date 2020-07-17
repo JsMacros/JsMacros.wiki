@@ -7,10 +7,14 @@ I've written these docs in JavaScript, and haven't implemented functions because
 ### BlockDataHelper
 ```javascript
 class BlockDataHelper {
-     constructor(net.minecraft.block.Block, net.minecraft.block.entity.BlockEntity);
+     constructor(net.minecraft.block.BlockState, net.minecraft.block.entity.BlockEntity, net.minecraft.util.math.BlockPos);
+     getX() // 1.1.7+
+     getY() // 1.1.7+
+     getZ() // 1.1.7+
      getId();             // returns a String.
      getName();           // returns a String.
      getNBT();            // returns a HashMap.
+     getBlockState() // 1.1.7+
      getRawBlock();       // returns the Block class that was passed in.
      getRawBlockEntity(); // returns the BlockEntity class that was passed in.
 }
