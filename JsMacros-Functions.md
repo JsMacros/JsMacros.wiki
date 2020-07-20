@@ -35,7 +35,7 @@ returns a string of the Minecraft Version.
 
 runs a script completely independent of the current script. callback not neccecairy, but could be useful.
 
-## getGameOptions()
+## getGameOptions() *1.1.7+*
 *Example:* `jsmacros.getGameOptions()`
 
 returns an [OptionsHelper](https://github.com/wagyourtail/JsMacros/wiki/Translation-Classes#optionshelper-117)
