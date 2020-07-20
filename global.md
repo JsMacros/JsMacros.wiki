@@ -11,6 +11,8 @@ class globalvars {
     putString(varname, string);
     putFloat(varname, float);
     putDouble(varname, double); //1.0.8+
+    putBoolean(varname, bool); //1.1.7+
+    putObject(varname, object) //1.1.7+ (this is for passing stuff like draw2d around, native "guest language" variables don't like being passed around tho...)
 
     getType(varname); // returns: "Int", "String", "Float", "Double" or null;
 
@@ -19,6 +21,8 @@ class globalvars {
     getString(varname);
     getFloat(varname);
     getDouble(varname); //1.0.8+
+    getBoolean(varname); //1.1.7+
+    getObject(varname); //1.1.7+
 
     getRaw(); // returns the raw HashMap<String, Object>;
 }
