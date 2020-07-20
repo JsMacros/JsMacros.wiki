@@ -50,3 +50,12 @@ returns the current time.
 *Example:* `world.getTimeOfDay();`
 
 returns the current time of day.
+
+## playSound(String, float, float, double, double, double) *1.1.7+*
+*Example: `world.playSound("block.anvil.use", volume, pitch, x, y, z);`
+
+`x,y,z` are an optional set of variables.
+`volume` and `pitch` are also seperately optional
+
+## playSoundFile(String, double) *1.1.7+*
+*Example:* `world.playSound(path_from_macroFolder, volume)`
