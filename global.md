@@ -14,7 +14,7 @@ class globalvars {
     putBoolean(varname, bool); //1.1.7+
     putObject(varname, object) //1.1.7+ (this is for passing stuff like draw2d around, native "guest language" variables don't like being passed around tho...)
 
-    getType(varname); // returns: "Int", "String", "Float", "Double" or null;
+    getType(varname); // returns: "Int", "String", "Float", "Double", "Boolean", "Object" or null;
 
     // if the type is wrong these will return null;
     getInt(varname);
