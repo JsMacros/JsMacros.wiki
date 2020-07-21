@@ -43,4 +43,4 @@ returns an [OptionsHelper](https://github.com/wagyourtail/JsMacros/wiki/Translat
 ## open(String) *1.1.8+*
 `Example:` `jsmacros.open("http://github.com")`
 
-opens a URL externally. (`file://` will have it open with default for filetype)
+opens a URI externally. (`file://` will have it open with default for filetype)
