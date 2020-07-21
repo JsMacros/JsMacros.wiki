@@ -67,7 +67,7 @@ returns the generated [TextFieldWidgetHelper](https://github.com/wagyourtail/JsM
 removes a [TextFieldWidgetHelper](https://github.com/wagyourtail/JsMacros/wiki/Translation-Classes#textfieldwidgethelper-105) from the screen.
 
 ## addText(String, Int, Int, Int, Bool) *1.0.5+*
-*Example:* `scr.addText("Text", x, y, argbHex, shadow)`
+*Example:* `scr.addText("Text", x, y, rgbHex, shadow)`
 
 returns the [text](#subclass-text-105) object.
 
