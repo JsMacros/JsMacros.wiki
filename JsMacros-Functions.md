@@ -40,7 +40,7 @@ runs a script completely independent of the current script. callback not necceca
 
 returns an [OptionsHelper](https://github.com/wagyourtail/JsMacros/wiki/Translation-Classes#optionshelper-117)
 
-## open() *1.1.8+*
+## open(String) *1.1.8+*
 `Example:` `jsmacros.open("http://github.com")`
 
 opens a URL externally. (`file://` will have it open with default for filetype)
