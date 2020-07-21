@@ -13,12 +13,12 @@ add a header to the request.
 ## get() *1.1.8+*
 *Example:* `req.get()`
 
-returns an instance of the [HTTPRequest$response]() class.
+returns an instance of the [HTTPRequest$response](#subclass-response-118) class.
 
 ## post(String)
 *Example:* `req.post(data)`
 
-returns an instance of the [HTTPRequest$response]() class.
+returns an instance of the [HTTPRequest$response](#subclass-response-118) class.
 
 ## subclass response *1.1.8+*
 ```javascript
