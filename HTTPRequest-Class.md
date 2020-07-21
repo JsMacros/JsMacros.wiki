@@ -15,7 +15,7 @@ add a header to the request.
 
 returns an instance of the [HTTPRequest$response](#subclass-response-118) class.
 
-## post(String)
+## post(String) *1.1.8+*
 *Example:* `req.post(data)`
 
 returns an instance of the [HTTPRequest$response](#subclass-response-118) class.
