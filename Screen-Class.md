@@ -79,6 +79,7 @@ removes a [text](#subclass-text-105) element from the screen.
 ## subclass text *1.0.5+*
 ```javascript
 class text {
+    this.color //int
     constructor(text, x, y, color, shadow); // text is a String. x,y,color are Ints. shadow is a boolean.
     setPos(x, y);
     setText(String text);
