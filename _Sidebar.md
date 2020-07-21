@@ -9,11 +9,13 @@
   * [World](https://github.com/wagyourtail/JsMacros/wiki/World-Functions)
   * [Player](https://github.com/wagyourtail/JsMacros/wiki/Player-Functions)
   * [Hud](https://github.com/wagyourtail/JsMacros/wiki/Hud-Functions)
+  * [Request](https://github.com/wagyourtail/JsMacros/wiki/Request-Functions)
 * Classes
   * [Inventory](https://github.com/wagyourtail/JsMacros/wiki/Inventory-Class)
   * [Screen](https://github.com/wagyourtail/JsMacros/wiki/Screen-Class)
   * [Draw2D](https://github.com/wagyourtail/JsMacros/wiki/Draw2D-Class)
   * [Draw3D](https://github.com/wagyourtail/JsMacros/wiki/Draw3D-Class)
+  * [HTTPRequest](https://github.com/wagyourtail/JsMacros/wiki/HTTPRequest-Class)
 * Events
   * [KEY](https://github.com/wagyourtail/JsMacros/wiki/Key-Event)
   * [JOIN_SERVER](https://github.com/wagyourtail/JsMacros/wiki/Join-Server-Event)
