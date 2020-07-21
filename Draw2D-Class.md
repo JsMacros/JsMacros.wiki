@@ -51,8 +51,11 @@ returns the [text](#subclass-text-105) object.
 
 removes a [text](#subclass-text-105) element from the screen.
 
-## addRect(Int, Int, Int, Int, Int) *1.0.5+*
-*Example:* `overlay.addRect(x1, y1, x2, y2, argbHex)`
+## addRect(Int, Int, Int, Int, Int, [int]) *1.0.5+*
+*Example:* `overlay.addRect(x1, y1, x2, y2, argbHex, alpha)`
+
+* alpha was added in version *1.1.8+*
+  * alpha is optional and can just be in the `argbHex` field.
 
 returns the [rect](#subclass-rect-105) object.
 
@@ -90,8 +93,10 @@ class text {
 ```javascript
 class rect {
     constructor(x1, y1, x2, y2, color); //  x1,y1,x2,y2,color are Ints.
+    constructor(x1, y1, x2, y2, color, alpha); // 1.1.8+ x1,y1,x2,y2,color,alpha are Ints.
     setPos(x, y);
-    setColor(int color);
+    setColor(color);
+    setColor(color, alpha); //1.1.8+
 }
 ```
 
