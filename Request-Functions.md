@@ -8,9 +8,11 @@ returns an instance of [HTTPRequest](https://github.com/wagyourtail/JsMacros/wik
 ## get(String, [Map<String, String>]) *1.1.8+*
 *Example:* `request.get(url, headers)`
 
+headers are optional.
 returns an instance of [HTTPRequest$response](https://github.com/wagyourtail/JsMacros/wiki/HTTPRequest-Class#subclass-response-118)
 
 ## post(String, String, [Map<String, String>]) *1.1.8+*
 *Example:* `request.get(url, data, headers)`
 
+headers are optional.
 returns an instance of [HTTPRequest$response](https://github.com/wagyourtail/JsMacros/wiki/HTTPRequest-Class#subclass-response-118)
