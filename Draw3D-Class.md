@@ -6,7 +6,7 @@ The Draw3D Class, methods are as follows:
 Initialize, to call this it is easiest to refer to [Hud](https://github.com/wagyourtail/JsMacros/wiki/Hud-Functions#createdraw3d-106).
 
 ## addBox(Double, Double, Double, Double, Double, Double, Int, [Int], Int, [Int], Bool) *1.0.6+*
-*Example:* `overlay.addBox(x1, y1, z1, x2, y2, z2, color, alpha, fillColor, fillAlpha, True)`
+*Example:* `overlay.addBox(x1, y1, z1, x2, y2, z2, color, alpha, fillColor, fillAlpha, fillBool)`
 
 * alpha fields were added in version *1.1.8+*
   * alpha fields are optional and can just be in the `argbHex` field.
