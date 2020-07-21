@@ -97,6 +97,7 @@ class rect {
     setPos(x, y);
     setColor(color);
     setColor(color, alpha); //1.1.8+
+    setAlpha(alpha); //1.1.8+
 }
 ```
 
