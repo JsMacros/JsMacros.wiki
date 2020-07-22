@@ -21,3 +21,8 @@ returns an instance of [HTTPRequest$response](https://github.com/wagyourtail/JsM
 *Example:* `request.createWS(uri)`
 
 creates an instance of [WebSocket](https://github.com/wagyourtail/JsMacros/wiki/WebSocket-Class)
+
+## createWS2(String) *1.1.9+*
+*Example:* `request.createWS2(address)`
+
+creates an instance of [Websocket2](https://github.com/wagyourtail/JsMacros/wiki/Websocket2-Class)
