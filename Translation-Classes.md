@@ -28,6 +28,7 @@ class EntityHelper {
      getPos();  // returns a HashMap.
      getName(); // returns a String.
      getType(); // returns a String.
+     setGlowing(bool) // 1.1.8+
      getRaw();  // returns the Entity class that was passed in.
 }
 ```
