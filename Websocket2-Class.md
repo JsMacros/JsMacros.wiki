@@ -45,6 +45,18 @@ ws.onClose = (webSocket, err) => {
 }
 ```
 
+## onFrame *1.1.9+*
+put a function here for callback.
+
+frame is of the [WebSocketFrame](https://takahikokawasaki.github.io/nv-websocket-client/com/neovisionaries/ws/client/WebSocketFrame.html) type
+
+*Example:*
+```javascript
+ws.onFrame = (webSocket, frame) => {
+    chat.log(frame);
+}
+```
+
 ## Disconnect class *1.1.9+*
 ```js
 class {
