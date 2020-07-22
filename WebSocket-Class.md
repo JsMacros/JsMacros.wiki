@@ -2,7 +2,7 @@ the WebSocket class extends [WebSocketClient](https://github.com/TooTallNate/Jav
 
 
 ## WebSocket(String)
-`new WebSocket(uri)`
+*Example:* `new WebSocket(uri)`
 
 Initialize, to call this it is easiest to refer to [Request]().
 
@@ -51,3 +51,4 @@ class {
 
     constructor(code, reason, remote);
 }
+```
