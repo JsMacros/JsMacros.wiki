@@ -10,12 +10,15 @@
   * [Player](https://github.com/wagyourtail/JsMacros/wiki/Player-Functions)
   * [Hud](https://github.com/wagyourtail/JsMacros/wiki/Hud-Functions)
   * [Request](https://github.com/wagyourtail/JsMacros/wiki/Request-Functions)
+  * [FS](https://github.com/wagyourtail/JsMacros/wiki/FS-Functions)
 * Classes
   * [Inventory](https://github.com/wagyourtail/JsMacros/wiki/Inventory-Class)
   * [Screen](https://github.com/wagyourtail/JsMacros/wiki/Screen-Class)
   * [Draw2D](https://github.com/wagyourtail/JsMacros/wiki/Draw2D-Class)
   * [Draw3D](https://github.com/wagyourtail/JsMacros/wiki/Draw3D-Class)
   * [HTTPRequest](https://github.com/wagyourtail/JsMacros/wiki/HTTPRequest-Class)
+  * [WebSocket](https://github.com/wagyourtail/JsMacros/wiki/WebSocket-Class)
+  * [FileHandler](https://github.com/wagyourtail/JsMacros/wiki/FileHandler-Class)
 * Events
   * [KEY](https://github.com/wagyourtail/JsMacros/wiki/Key-Event)
   * [JOIN_SERVER](https://github.com/wagyourtail/JsMacros/wiki/Join-Server-Event)
