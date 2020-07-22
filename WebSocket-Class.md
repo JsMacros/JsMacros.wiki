@@ -1,12 +1,13 @@
+# *1.1.8+*
 the WebSocket class extends [WebSocketClient](https://github.com/TooTallNate/Java-WebSocket/blob/master/src/main/java/org/java_websocket/client/WebSocketClient.java)
 
 
-## WebSocket(String)
+## WebSocket(String) *1.1.8+*
 *Example:* `new WebSocket(uri)`
 
 Initialize, to call this it is easiest to refer to [Request]().
 
-## onOpen
+## onOpen *1.1.8+*
 put a function here for callback.
 *Example:*
 ```javascript
@@ -15,7 +16,7 @@ ws.onOpen = (webSocket, handshake) => {
 }
 ```
 
-## onMessage
+## onMessage *1.1.8+*
 put a function here for callback.
 *Example:*
 ```javascript
@@ -24,7 +25,7 @@ ws.onMessage = (webSocket, message) => {
 }
 ```
 
-## onClose
+## onClose *1.1.8+*
 put a function here for callback.
 *Example:*
 ```javascript
@@ -33,7 +34,7 @@ ws.onClose = (webSocket, closeData) => {
 }
 ```
 
-## onError
+## onError *1.1.8+*
 put a function here for callback.
 *Example:*
 ```javascript
@@ -42,7 +43,7 @@ ws.onClose = (webSocket, err) => {
 }
 ```
 
-## closeData class
+## closeData class *1.1.8+*
 ```js
 class {
     this.code; //int status code
