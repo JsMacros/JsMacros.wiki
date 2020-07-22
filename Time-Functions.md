@@ -1,4 +1,5 @@
 #JS Only
+
 the time functions are:
 
 ## time()
