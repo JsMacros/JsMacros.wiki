@@ -1,6 +1,6 @@
 ## 1.1.8+
 ## JS Only
-* use os and stuff in python... it's probably better anyway.
+* use `import os` and stuff in python... it's probably better anyway.
 
 the FS methods are as follows:
 
