@@ -1,4 +1,4 @@
-#JS Only
+### JS Only
 
 the time functions are:
 
