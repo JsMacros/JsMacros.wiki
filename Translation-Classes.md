@@ -29,6 +29,8 @@ class EntityHelper {
      getX() // 1.0.8+
      getY() // 1.0.8+
      getZ() // 1.0.8+
+     getPitch() // 1.0.8+
+     getYaw() // 1.0.8+
      getName(); // returns a String.
      getType(); // returns a String.
      setGlowing(bool) // 1.1.8+
