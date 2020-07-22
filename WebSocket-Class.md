@@ -1,5 +1,5 @@
 # *1.1.8+*
-the WebSocket class extends [WebSocketClient](https://github.com/TooTallNate/Java-WebSocket/blob/master/src/main/java/org/java_websocket/client/WebSocketClient.java)
+the WebSocket class extends [WebSocketClient](https://www.javadoc.io/static/org.java-websocket/Java-WebSocket/1.5.1/org/java_websocket/client/WebSocketClient.html)
 
 
 ## WebSocket(String) *1.1.8+*
