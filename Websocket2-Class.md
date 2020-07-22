@@ -5,7 +5,7 @@ the Websocket2 class extends [WebSocketAdapter](https://takahikokawasaki.github.
 ## Websocket2(String) *1.1.9+*
 *Example:* `new Websocket2(address)`
 
-Initialize, to call this it is easiest to refer to [Request]().
+Initialize, to call this it is easiest to refer to [Request](https://github.com/wagyourtail/JsMacros/wiki/Request-Functions).
 
 ## onConnect *1.1.9+*
 put a function here for callback.
