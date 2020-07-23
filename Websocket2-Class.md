@@ -57,6 +57,46 @@ ws.onFrame = (webSocket, frame) => {
 }
 ```
 
+
+## connect() *1.1.9+*
+A function that tells the websocket to connect
+
+returns `this` object
+```javascript
+ws.connect()
+```
+
+## close() *1.1.9+*
+A function that tells the websocket to close
+
+returns `this` object
+```javascript
+ws.close()
+```
+
+## close(closeCode) *1.1.9+*
+A function that tells the websocket to close with a specified close code
+
+returns `this` object
+```javascript
+ws.close(1) // closes the connection with close code 1
+```
+
+## sendText(text) *1.1.9+*
+A function that sends a text message to the websocket
+
+returns `this` object
+```javascript
+ws.sendText("text")
+```
+
+## getWs() *1.1.9+*
+A function that returns the NeoVisionaries [WebSocket](https://takahikokawasaki.github.io/nv-websocket-client/com/neovisionaries/ws/client/WebSocket.html) object
+```javascript
+realWs = ws.getWs()
+```
+
+
 ## Disconnect class *1.1.9+*
 ```js
 class {
