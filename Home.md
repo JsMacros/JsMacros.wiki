@@ -42,7 +42,7 @@ In order to use `JEP` you will need to install it using the guide for your OS on
 * for windows:
   * make sure you put python and pip in your path when installing it.
   * install the newest version of [Visual C++ Build Tools](https://visualstudio.microsoft.com/visual-cpp-build-tools/)
-  * launch the developer command prompt (64 or 32 depending on the python version), and run `pip install -U jep`.
+  * launch the developer command prompt, and run `pip install -U jep`.
   * copy the DLL from `Python38\Lib\site-packages\jep\jep.dll` to your minecraft directory
   * set the path for the dll and enable JEP support in `.minecraft/config/jsMacros/options.json`
   * profit
