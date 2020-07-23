@@ -40,7 +40,7 @@ It is annoying to setup but if you go through the effort It will give you full c
 In order to use `JEP` you will need to install it using the guide for your OS on their [wiki](https://github.com/ninia/jep/wiki).
 
 * for windows:
-  * make sure you put python and pip in your path when installing it.
+  * make sure you put python and pip in your path when installing.
   * install the newest version of [Visual C++ Build Tools](https://visualstudio.microsoft.com/visual-cpp-build-tools/)
   * launch the developer command prompt, and run `pip install -U jep`.
   * copy the DLL from `Python38\Lib\site-packages\jep\jep.dll` to your minecraft directory
