@@ -1,4 +1,4 @@
-# *1.1.8+*
+# *1.1.8+* (broken until first 1.1.9 beta)
 the WebSocket class extends [WebSocketClient](https://www.javadoc.io/static/org.java-websocket/Java-WebSocket/1.5.1/org/java_websocket/client/WebSocketClient.html)
 
 
