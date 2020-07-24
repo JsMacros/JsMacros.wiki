@@ -16,6 +16,15 @@ scr.onInit = (screen_obj) => {
 }
 ```
 
+## onClose *1.1.9+*
+when the screen closes, this should be triggered.
+*Example:*
+```javascript
+scr.onClose = (scr_obj) => {
+    chat.log("screen closed");
+}
+```
+
 ## getWidth() *1.0.5+*
 *Example:* `scr.getWidth()`
 
@@ -75,6 +84,11 @@ returns the [text](#subclass-text-105) object.
 *Example:* `scr.removeText(t)`
 
 removes a [text](#subclass-text-105) element from the screen.
+
+## close() *1.1.9+*
+*Example:* `scr.close()`
+
+closes the screen.
 
 ## subclass text *1.0.5+*
 ```javascript
