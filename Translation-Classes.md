@@ -154,7 +154,7 @@ class TextFieldWidgetHelper {
     constructor(net.minecraft.client.options.GameOptions);
     getCloudMode() // int 0:OFF 2:FANCY
     setCloudMode(int)
-    getGraphicsMode() // int 0: FAST 2:FABULOUS
+    getGraphicsMode() // int 0:FAST 2:FABULOUS
     setGraphicsMode(int)
     getResourcePacks() // arraylist. I don't currently had a add/remove function...
     isRightHanded() // boolean
