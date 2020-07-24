@@ -100,6 +100,8 @@ previously called `PlayerListHelper` in 1.0.2
 class PlayerListEntryHelper {
     constructor(net.minecraft.client.network.PlayerListEntry);
     getName(); // returns a String.
+    getUUID(); // 1.1.9+ string.
+    getDisplayText() //1.1.9+ TextHelper
     getRaw();  // returns the PlayerListEntity class that was passed in.
 }
 ```
