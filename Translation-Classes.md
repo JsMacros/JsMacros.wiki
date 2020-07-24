@@ -149,7 +149,7 @@ class TextFieldWidgetHelper {
     getRaw() // returns the net.minecraft.text.Text
 ```
 
-## OptionsHelper *1.1.7+*
+### OptionsHelper *1.1.7+*
 ```javascript
     constructor(net.minecraft.client.options.GameOptions);
     getCloudMode() // int 0:OFF 2:FANCY
