@@ -34,6 +34,9 @@ class EntityHelper {
      getName(); // returns a String.
      getType(); // returns a String.
      setGlowing(bool) // 1.1.8+
+     isGlowing() // 1.1.9+
+     isInLava() // 1.1.9+
+     isOnFire() // 1.1.9+
      getRaw();  // returns the Entity class that was passed in.
 }
 ```
