@@ -25,6 +25,9 @@ class rect {
 class item {
     constructor(x, y, item, overlay); // x,y are Ints. item is a string or an ItemStackHelper. overlay is a boolean and is only in 1.2.0+
     setPos(x, y);
+    setOverlay(bool); // 1.2.0+ 
+    setOverlayText(str); // 1.2.0+ (it's probably a good idea to use `.copy()` when passing an ItemStackHelper)
+    getItem(); //1.2.0+ returns the ItemStackHelper
     setItem(item, count); // if item is a ItemStackHelper, don't include count.
 }
 ```
