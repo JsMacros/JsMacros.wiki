@@ -136,7 +136,7 @@ removes a [TextFieldWidgetHelper](https://github.com/wagyourtail/JsMacros/wiki/T
 
 returns the [RenderCommon$text](https://github.com/wagyourtail/JsMacros/wiki/RenderCommon-SubClass#subclass-text-105) object.
 
-## removeText(Screen$text) *1.0.5+*
+## removeText(RenderCommon$text) *1.0.5+*
 *Example:* `scr.removeText(t)`
 
 removes a [RenderCommon$text](https://github.com/wagyourtail/JsMacros/wiki/RenderCommon-SubClass#subclass-text-105) element from the screen.
@@ -148,7 +148,7 @@ removes a [RenderCommon$text](https://github.com/wagyourtail/JsMacros/wiki/Rende
 
 returns the [RenderCommon$rect](https://github.com/wagyourtail/JsMacros/wiki/RenderCommon-SubClass#subclass-rect-105) object.
 
-## removeRect(Draw2D$rect) *1.2.0+*
+## removeRect(RenderCommon$rect) *1.2.0+*
 *Example:* `overlay.removeRect(r)`
 
 removes a [RenderCommon$rect](https://github.com/wagyourtail/JsMacros/wiki/RenderCommon-SubClass#subclass-rect-105) element from the screen.
@@ -163,7 +163,7 @@ returns the [RenderCommon$item](https://github.com/wagyourtail/JsMacros/wiki/Ren
 
 returns the [RenderCommon$item](https://github.com/wagyourtail/JsMacros/wiki/RenderCommon-SubClass#subclass-item-105) object.
 
-## removeItem(Draw2D$item) *1.2.0+*
+## removeItem(RenderCommon$item) *1.2.0+*
 *Example:* `overlay.removeItem(i)`
 
 removes an [RenderCommon$item](https://github.com/wagyourtail/JsMacros/wiki/RenderCommon-SubClass#subclass-item-105) element from the screen.
