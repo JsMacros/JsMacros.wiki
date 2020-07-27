@@ -15,6 +15,7 @@
   * [Inventory](https://github.com/wagyourtail/JsMacros/wiki/Inventory-Class)
   * [Screen](https://github.com/wagyourtail/JsMacros/wiki/Screen-Class)
   * [Draw2D](https://github.com/wagyourtail/JsMacros/wiki/Draw2D-Class)
+    * [RenderCommon](https://github.com/wagyourtail/JsMacros/wiki/RenderCommon-SubClass)
   * [Draw3D](https://github.com/wagyourtail/JsMacros/wiki/Draw3D-Class)
   * [HTTPRequest](https://github.com/wagyourtail/JsMacros/wiki/HTTPRequest-Class)
   * [WebSocket](https://github.com/wagyourtail/JsMacros/wiki/WebSocket-Class)
