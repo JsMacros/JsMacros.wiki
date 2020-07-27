@@ -27,6 +27,7 @@ class globalvars {
 
     getObject(varname); //1.1.7+
 
+    remove(varname); //1.2.0+
 
     getRaw(); // returns the raw HashMap<String, Object>;
 }
