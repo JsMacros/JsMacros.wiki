@@ -46,6 +46,12 @@ class EntityHelper {
 class PlayerEntityHelper extends EntityHelper {
     constructor(net.minecraft.entity.player.PlayerEntity);
     getAbilities(); // returns a PlayerAbilitiesHelper. (1.0.3+)
+    getMainHand() //1.2.0+
+    getOffHand() //1.2.0+
+    getHeadArmor() //1.2.0+
+    getChestArmor() //1.2.0+
+    getLegArmor() //1.2.0+
+    getFootArmor() //1.2.0+
     getRaw(); // returns the PlayerEntity class that was passed in.
 }
 ```
@@ -56,12 +62,6 @@ class ClientPlayerEntityHelper extends PlayerEntityHelper {
     constructor(net.minecraft.client.network.ClientPlayerEntity);
     lookAt(pitch, yaw); //1.0.8+
     getFoodLevel() //1.1.2+
-    getMainHand() //1.1.5+
-    getOffHand() //1.1.5+
-    getHeadArmor() //1.1.6+
-    getChestArmor() //1.1.6+
-    getLegArmor() //1.1.6+
-    getFootArmor() //1.1.6+
     getRaw();
 }
 ```
