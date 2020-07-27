@@ -62,6 +62,15 @@ scr.onKeyPressed = (keycode, modifiers) => {
 }
 ```
 
+## onScroll *1.2.0+*
+put a js function here.
+*Example:* 
+```javascript
+scr.onScroll = (pos2D, scrollAmmt) => {
+    chat.log(`${pos2D.x} ${pos2D.y} ${scrollAmmt}`);
+}
+```
+
 ## getWidth() *1.0.5+*
 *Example:* `scr.getWidth()`
 
