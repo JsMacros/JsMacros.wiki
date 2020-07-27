@@ -99,17 +99,17 @@ returns an `ArrayList` of [TextFieldWidgetHelpers](https://github.com/wagyourtai
 ## getTexts() *1.0.5+*
 *Example:* `scr.getTexts()`
 
-returns an `ArrayList` of [text](#subclass-text-105) elements.
+returns an `ArrayList` of [RenderCommon$text](https://github.com/wagyourtail/JsMacros/wiki/RenderCommon-SubClass#subclass-text-105) elements.
 
 ## getRects() *1.2.0+*
 *Example:* `overlay.getRects()`
 
-returns an `ArrayList` of [rect](#subclass-rect-105) elements.
+returns an `ArrayList` of [RenderCommon$rect](https://github.com/wagyourtail/JsMacros/wiki/RenderCommon-SubClass#subclass-rect-105) elements.
 
 ## getItems() *1.2.0+*
 *Example:* `overlay.getItems()`
 
-returns an `ArrayList` of [item](#subclass-item-105) elements.
+returns an `ArrayList` of [RenderCommon$item](https://github.com/wagyourtail/JsMacros/wiki/RenderCommon-SubClass#subclass-item-105) elements.
 
 ## addButton(Int, Int, Int, Int, String, BiConsumer) *1.0.5+*
 *Example:* `scr.addButton(x, y, width, height, "TextOnButton", (ButtonWidgetHelper, Screen) => {})`
@@ -134,39 +134,39 @@ removes a [TextFieldWidgetHelper](https://github.com/wagyourtail/JsMacros/wiki/T
 ## addText(String, Int, Int, Int, Bool) *1.0.5+*
 *Example:* `scr.addText("Text", x, y, rgbHex, shadow)`
 
-returns the [text](#subclass-text-105) object.
+returns the [RenderCommon$text](https://github.com/wagyourtail/JsMacros/wiki/RenderCommon-SubClass#subclass-text-105) object.
 
 ## removeText(Screen$text) *1.0.5+*
 *Example:* `scr.removeText(t)`
 
-removes a [text](#subclass-text-105) element from the screen.
+removes a [RenderCommon$text](https://github.com/wagyourtail/JsMacros/wiki/RenderCommon-SubClass#subclass-text-105) element from the screen.
 
 ## addRect(Int, Int, Int, Int, Int, [int]) *1.2.0+*
 *Example:* `overlay.addRect(x1, y1, x2, y2, argbHex, alpha)`
 
 * alpha is optional and can just be in the `argbHex` field.
 
-returns the [rect](#subclass-rect-105) object.
+returns the [RenderCommon$rect](https://github.com/wagyourtail/JsMacros/wiki/RenderCommon-SubClass#subclass-rect-105) object.
 
 ## removeRect(Draw2D$rect) *1.2.0+*
 *Example:* `overlay.removeRect(r)`
 
-removes a [rect](#subclass-rect-105) element from the screen.
+removes a [RenderCommon$rect](https://github.com/wagyourtail/JsMacros/wiki/RenderCommon-SubClass#subclass-rect-105) element from the screen.
 
 ## addItem(Int, Int, ItemStackHelper) *1.2.0+*
 *Example:* `overlay.addItem(x, y, item)`
 
-returns the [item](#subclass-item-105) object.
+returns the [RenderCommon$item](https://github.com/wagyourtail/JsMacros/wiki/RenderCommon-SubClass#subclass-item-105) object.
 
 ## addItem(Int, Int, String) *1.2.0+*
 *Example:* `overlay.addItem(x, y, itemid)`
 
-returns the [item](#subclass-item-105) object.
+returns the [RenderCommon$item](https://github.com/wagyourtail/JsMacros/wiki/RenderCommon-SubClass#subclass-item-105) object.
 
 ## removeItem(Draw2D$item) *1.2.0+*
 *Example:* `overlay.removeItem(i)`
 
-removes an [item](#subclass-item-105) element from the screen.
+removes an [RenderCommon$item](https://github.com/wagyourtail/JsMacros/wiki/RenderCommon-SubClass#subclass-item-105) element from the screen.
 
 ## close() *1.1.9+*
 *Example:* `scr.close()`
