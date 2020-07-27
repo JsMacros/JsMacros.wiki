@@ -25,6 +25,18 @@ scr.onClose = (scr_obj) => {
 }
 ```
 
+
+## onMouseDown *1.0.5+*
+put a js function here for initializing elements.
+*Example:* 
+```javascript
+scr.onInit = (screen_obj) => {
+    screen_obj.addButton(Math.floor(screen_obj.getWidth() / 2 - 100), Math.floor(screen_obj.getHeight() / 2 - 10), 200, 10, "Hello, World!", () => {
+        chat.log("Hello, World!");
+    });
+}
+```
+
 ## getWidth() *1.0.5+*
 *Example:* `scr.getWidth()`
 
@@ -54,6 +66,16 @@ returns an `ArrayList` of [TextFieldWidgetHelpers](https://github.com/wagyourtai
 *Example:* `scr.getTexts()`
 
 returns an `ArrayList` of [text](#subclass-text-105) elements.
+
+## getRects() *1.2.0+*
+*Example:* `overlay.getRects()`
+
+returns an `ArrayList` of [rect](#subclass-rect-105) elements.
+
+## getItems() *1.2.0+*
+*Example:* `overlay.getItems()`
+
+returns an `ArrayList` of [item](#subclass-item-105) elements.
 
 ## addButton(Int, Int, Int, Int, String, BiConsumer) *1.0.5+*
 *Example:* `scr.addButton(x, y, width, height, "TextOnButton", (ButtonWidgetHelper, Screen) => {})`
@@ -85,18 +107,54 @@ returns the [text](#subclass-text-105) object.
 
 removes a [text](#subclass-text-105) element from the screen.
 
+## addRect(Int, Int, Int, Int, Int, [int]) *1.2.0+*
+*Example:* `overlay.addRect(x1, y1, x2, y2, argbHex, alpha)`
+
+* alpha is optional and can just be in the `argbHex` field.
+
+returns the [rect](#subclass-rect-105) object.
+
+## removeRect(Draw2D$rect) *1.2.0+*
+*Example:* `overlay.removeRect(r)`
+
+removes a [rect](#subclass-rect-105) element from the screen.
+
+## addItem(Int, Int, ItemStackHelper) *1.2.0+*
+*Example:* `overlay.addItem(x, y, item)`
+
+returns the [item](#subclass-item-105) object.
+
+## addItem(Int, Int, String) *1.2.0+*
+*Example:* `overlay.addItem(x, y, itemid)`
+
+returns the [item](#subclass-item-105) object.
+
+## removeItem(Draw2D$item) *1.2.0+*
+*Example:* `overlay.removeItem(i)`
+
+removes an [item](#subclass-item-105) element from the screen.
+
 ## close() *1.1.9+*
 *Example:* `scr.close()`
 
 closes the screen.
 
-## subclass text *1.0.5+*
+## subclass Pos2D *1.2.0+*
 ```javascript
-class text {
-    this.color //int
-    constructor(text, x, y, color, shadow); // text is a String. x,y,color are Ints. shadow is a boolean.
-    setPos(x, y);
-    setText(String text);
-    getWidth() // text length.
+class Pos2D {
+    this.x //double
+    this.y //double
+    constructor(x, y);
+}
+```
+
+## subclass Vec2D *1.2.0+*
+```javascript
+class Pos2D {
+    this.x1 //double
+    this.y1 //double
+    this.x2
+    this.y2
+    constructor(x1, y1, x2, y2);
 }
 ```
