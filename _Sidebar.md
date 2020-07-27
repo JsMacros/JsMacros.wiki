@@ -40,4 +40,5 @@
   * [PLAYER_LEAVE](https://github.com/wagyourtail/JsMacros/wiki/Player-Leave-Event)
   * [TITLE](https://github.com/wagyourtail/JsMacros/wiki/Title-Event)
   * [HELD_ITEM](https://github.com/wagyourtail/JsMacros/wiki/Held-Item-Event)
+  * [ARMOR_CHANGE](https://github.com/wagyourtail/JsMacros/wiki/Armor-Change-Event)
 * [Translation Classes](https://github.com/wagyourtail/JsMacros/wiki/Translation-Classes)
