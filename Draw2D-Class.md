@@ -44,7 +44,7 @@ returns an `ArrayList` of [RenderCommon$item](https://github.com/wagyourtail/JsM
 ## addText(String, Int, Int, Int, Bool) *1.0.5+*
 *Example:* `overlay.addText("Text", x, y, argbHex, shadow)`
 
-returns the [text](https://github.com/wagyourtail/JsMacros/wiki/RenderCommon-SubClass#subclass-text-105) object.
+returns the [RenderCommon$text](https://github.com/wagyourtail/JsMacros/wiki/RenderCommon-SubClass#subclass-text-105) object.
 
 ## removeText(RenderCommon$text) *1.0.5+*
 *Example:* `overlay.removeText(t)`
@@ -67,12 +67,12 @@ removes a [RenderCommon$rect](https://github.com/wagyourtail/JsMacros/wiki/Rende
 ## addItem(Int, Int, ItemStackHelper) *1.0.5+*
 *Example:* `overlay.addItem(x, y, item)`
 
-returns the [item](https://github.com/wagyourtail/JsMacros/wiki/RenderCommon-SubClass#subclass-item-105) object.
+returns the [RenderCommon$item](https://github.com/wagyourtail/JsMacros/wiki/RenderCommon-SubClass#subclass-item-105) object.
 
 ## addItem(Int, Int, String) *1.0.5+*
 *Example:* `overlay.addItem(x, y, itemid)`
 
-returns the [item](https://github.com/wagyourtail/JsMacros/wiki/RenderCommon-SubClass#subclass-item-105) object.
+returns the [RenderCommon$item](https://github.com/wagyourtail/JsMacros/wiki/RenderCommon-SubClass#subclass-item-105) object.
 
 ## removeItem(RenderCommon$item) *1.0.5+*
 *Example:* `overlay.removeItem(i)`
