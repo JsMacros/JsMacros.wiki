@@ -26,14 +26,39 @@ scr.onClose = (scr_obj) => {
 ```
 
 
-## onMouseDown *1.0.5+*
-put a js function here for initializing elements.
+## onMouseDown *1.2.0+*
+put a js function here.
 *Example:* 
 ```javascript
-scr.onInit = (screen_obj) => {
-    screen_obj.addButton(Math.floor(screen_obj.getWidth() / 2 - 100), Math.floor(screen_obj.getHeight() / 2 - 10), 200, 10, "Hello, World!", () => {
-        chat.log("Hello, World!");
-    });
+scr.onMouseDown = (pos2D, m_btn) => {
+    chat.log(`${pos2D.x} ${pos2D.y} ${m_btn}`);
+}
+```
+
+## onMouseDrag *1.2.0+*
+put a js function here.
+*Example:* 
+```javascript
+scr.onMouseDown = (vec2D, m_btn) => {
+    chat.log(`x:${vec2D.x1} y:${vec2D.y1} dx:${vec2d.x2} dy:${vec2d.y2} ${m_btn}`);
+}
+```
+
+## onMouseUp *1.2.0+*
+put a js function here.
+*Example:* 
+```javascript
+scr.onMouseUp = (pos2D, m_btn) => {
+    chat.log(`${pos2D.x} ${pos2D.y} ${m_btn}`);
+}
+```
+
+## onKeyPressed *1.2.0+*
+put a js function here.
+*Example:* 
+```javascript
+scr.onKeyPressed = (keycode, modifiers) => {
+    chat.log(`${keycode} ${modifiers}`);
 }
 ```
 
