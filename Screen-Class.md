@@ -153,13 +153,13 @@ returns the [RenderCommon$rect](https://github.com/wagyourtail/JsMacros/wiki/Ren
 
 removes a [RenderCommon$rect](https://github.com/wagyourtail/JsMacros/wiki/RenderCommon-SubClass#subclass-rect-105) element from the screen.
 
-## addItem(Int, Int, ItemStackHelper) *1.2.0+*
-*Example:* `overlay.addItem(x, y, item)`
+## addItem(Int, Int, ItemStackHelper, boolean) *1.2.0+*
+*Example:* `overlay.addItem(x, y, item, showOverlay)`
 
 returns the [RenderCommon$item](https://github.com/wagyourtail/JsMacros/wiki/RenderCommon-SubClass#subclass-item-105) object.
 
-## addItem(Int, Int, String) *1.2.0+*
-*Example:* `overlay.addItem(x, y, itemid)`
+## addItem(Int, Int, String, boolean) *1.2.0+*
+*Example:* `overlay.addItem(x, y, itemid, showOverlay)`
 
 returns the [RenderCommon$item](https://github.com/wagyourtail/JsMacros/wiki/RenderCommon-SubClass#subclass-item-105) object.
 
