@@ -170,12 +170,14 @@ class TextFieldWidgetHelper {
     getGraphicsMode() // int 0:FAST 2:FABULOUS
     setGraphicsMode(int)
     getResourcePacks() // arraylist.
-    getEnabledResourcePacks(); //1.2.0+
-    setEnabledResourcePacks(str_array); //1.2.0+ 
+    getEnabledResourcePacks(); // 1.2.0+
+    setEnabledResourcePacks(str_array); // 1.2.0+ 
     isRightHanded() // boolean
     setRightHanded(bool)
     getFov() // double
     setFov(doub)
     getRenderDistance() //int
     setRenderDistance(int)
+    getRaw() // 1.2.0+ returns raw GameOptions class
 ```
+
