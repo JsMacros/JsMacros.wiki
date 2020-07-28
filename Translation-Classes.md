@@ -90,6 +90,7 @@ class ItemStackHelper {
     getDamage();    // returns an Int.
     getMaxDamage(); // returns an Int.
     getName();      // returns a String.
+    getDefaultName() //1.2.0
     getCount();     // returns an Int.
     getMaxCount();  // returns an Int.
     getItemID();    // returns a String.
