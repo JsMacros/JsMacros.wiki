@@ -44,3 +44,8 @@ returns an [OptionsHelper](https://github.com/wagyourtail/JsMacros/wiki/Translat
 `Example:` `jsmacros.open("http://github.com")`
 
 opens a URI externally. (`file://` will have it open with default for filetype)
+
+## getFPS() *1.2.0+*
+`Example:` `jsmacros.getFPS()`
+
+returns a string that includes the FPS (as well as some other related things).
