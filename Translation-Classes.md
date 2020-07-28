@@ -169,7 +169,9 @@ class TextFieldWidgetHelper {
     setCloudMode(int)
     getGraphicsMode() // int 0:FAST 2:FABULOUS
     setGraphicsMode(int)
-    getResourcePacks() // arraylist. I don't currently had a add/remove function...
+    getResourcePacks() // arraylist.
+    getEnabledResourcePacks(); //1.2.0+
+    setEnabledResourcePacks(str_array); //1.2.0+ 
     isRightHanded() // boolean
     setRightHanded(bool)
     getFov() // double
