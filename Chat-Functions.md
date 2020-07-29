@@ -26,3 +26,13 @@ returns a text helper from a provided string.
 *Example:* `chat.createTextHelperFromJSON(json);`
 
 returns a text helper from provided json. look at an existing recv_message text helper for some reference.
+
+## title(Object, Object, Int, Int, Int) *1.2.1+*
+*Example:* `chat.title("Test", textHelper, fadeInTicks, remainTicks, fadeOutTicks);`
+
+display a large title in the middle of the screen.
+
+## actionbar(Object, boolean) *1.2.1+*
+*Example:* `chat.actionbar(text, tinted)`
+
+displays a small title above the hotbar (like the item names)
