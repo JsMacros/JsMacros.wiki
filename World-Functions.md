@@ -59,3 +59,8 @@ returns the current time of day.
 
 ## playSoundFile(String, double) *1.1.7+*
 *Example:* `world.playSound(path_from_macroFolder, volume)`
+
+## getBossBars() *1.2.1+*
+*Example:* `world.getBossBars()`
+
+returns a `Map<String, BossBarHelper>` for the boss bars.
