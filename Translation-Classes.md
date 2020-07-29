@@ -181,3 +181,13 @@ class TextFieldWidgetHelper {
     getRaw() // 1.2.0+ returns raw GameOptions class
 ```
 
+### BossBarHelper *1.2.1+*
+```javascript
+    constructor(net.minecraft.entity.boss.BossBar);
+    getUUID(); //string
+    getPercent(); //float
+    getColor(); //string
+    getStyle(); //string
+    getName(); //textHelper
+    getRaw(); //returns the raw BossBar
+```
