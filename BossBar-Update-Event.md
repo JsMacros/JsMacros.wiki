@@ -5,4 +5,4 @@ this event is fired when there is an update to the bossbar hud.
 This event passes some arguments to javascript which can be accessed by the `ArrayList<String, Object>` called args. a list of these properties is:
 
 * **type:** `string` representing the update type.
-* **bossBar:** [BossBarHelper](https://github.com/wagyourtail/JsMacros/wiki/Translation-Classes#bossbarhelper-121).
+* **bossBar:** [BossBarHelper](https://github.com/wagyourtail/JsMacros/wiki/Translation-Classes#bossbarhelper-121) or null if update type was remove.
