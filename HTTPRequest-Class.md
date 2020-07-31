@@ -28,4 +28,5 @@ class response {
     constructor(InputStream, responseCode, headers)
     text() // generate text value from the input stream
     json() // generates json "java" output (HashMap<String, Object>) you should probable handle this in js/python instead.
+    byteArray() // array of raw bytes... for when strings don't cut it.
 }
