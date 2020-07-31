@@ -64,3 +64,8 @@ returns the current time of day.
 *Example:* `world.getBossBars()`
 
 returns a `Map<String, BossBarHelper>` for the boss bars.
+
+## isChunkLoaded(Int, Int) *1.2.2+*
+*Example:* `world.isChunkLoaded(chunkX, chunkZ)`
+
+for chunkX/chunkZ use the chunk coords (aka block coords >> 4)
