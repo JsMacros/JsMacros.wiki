@@ -1,4 +1,4 @@
-**1.2.0+**
+### 1.2.0+
 
 this event is fired when there is an update to the bossbar hud.
 
