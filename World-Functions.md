@@ -74,3 +74,8 @@ for chunkX/chunkZ use the chunk coords (aka block coords `>> 4`)
 *Example:* `world.getCurrentServerAddress()`
 
 returns a string representation of the current server's address.
+
+## writeSign(String, String, String, String) *1.2.2+*
+*Example:* `world.writeSign(line1, line2, line3, line4)`
+
+returns a boolean of whether sign screen was open.
