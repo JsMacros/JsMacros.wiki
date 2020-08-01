@@ -69,3 +69,8 @@ returns a `Map<String, BossBarHelper>` for the boss bars.
 *Example:* `world.isChunkLoaded(chunkX, chunkZ)`
 
 for chunkX/chunkZ use the chunk coords (aka block coords `>> 4`)
+
+## getCurrentServerAddress() *1.2.2+*
+*Example:* `world.getCurrentServerAddress()`
+
+returns a string representation of the current server's address.
