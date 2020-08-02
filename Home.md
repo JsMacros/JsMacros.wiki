@@ -20,6 +20,17 @@ Functions can't be passed between scripts, some variables *can* but only if they
 
 In the JS Compatibility docs, you may have noticed `Java.type` to directly grab java classes... to easier facilitate this I have created a [Yarn Mapping Viewer](https://wagyourtail.xyz/Projects/Yarn%20Mappings%20Viewer/App) so you will be able to figure out the obfuscated names of the Minecraft classes/methods/functions you wish to use.
 
+
+# 1.2.3+
+## Python moved out
+I've moved python out to it's own extension mod
+
+## extensions
+* [Jython](https://github.com/wagyourtail/JsMacros-Jython/releases): Python `2.7` support.
+* [JEP](https://github.com/wagyourtail/JsMacros-JEP/releases): Python `3.8` support, see the JEP section below for setup.
+* [lua](https://github.com/wagyourtail/JsMacros-Lua/releases): luaj (lua `5.2`) support.
+
+
 # Jython
 
 ### *1.0.9+* 
