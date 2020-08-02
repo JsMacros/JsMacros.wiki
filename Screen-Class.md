@@ -106,6 +106,11 @@ returns an `ArrayList` of [RenderCommon$text](https://github.com/wagyourtail/JsM
 
 returns an `ArrayList` of [RenderCommon$rect](https://github.com/wagyourtail/JsMacros/wiki/RenderCommon-SubClass#subclass-rect-105) elements.
 
+## getImages() *1.2.3+*
+*Example:* `overlay.getImages()`
+
+returns an `ArrayList` of [RenderCommon$image](https://github.com/wagyourtail/JsMacros/wiki/RenderCommon-SubClass#subclass-image-123) elements.
+
 ## getItems() *1.2.0+*
 *Example:* `overlay.getItems()`
 
@@ -152,6 +157,16 @@ returns the [RenderCommon$rect](https://github.com/wagyourtail/JsMacros/wiki/Ren
 *Example:* `overlay.removeRect(r)`
 
 removes a [RenderCommon$rect](https://github.com/wagyourtail/JsMacros/wiki/RenderCommon-SubClass#subclass-rect-105) element from the screen.
+
+## addImage(int, int, int, int, string, int, int, int, int, int, int) *1.2.3+*
+*Example:* `overlay.addImage(x, y, width, height, id, imageX, imageY, regionWidth, regionHeight, textureWidth, textureHeight)`
+
+returns the [RenderCommon$image](https://github.com/wagyourtail/JsMacros/wiki/RenderCommon-SubClass#subclass-image-123) object.
+
+##removeImage(RenderCommon$image) *1.2.3+*
+*Example:* `overlay.removeImage(image)`
+
+remove a [RenderCommon$image](https://github.com/wagyourtail/JsMacros/wiki/RenderCommon-SubClass#subclass-image-123) element from the screen.
 
 ## addItem(Int, Int, ItemStackHelper, boolean) *1.2.0+*
 *Example:* `overlay.addItem(x, y, item, showOverlay)`
