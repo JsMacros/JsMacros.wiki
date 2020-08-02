@@ -21,14 +21,17 @@ Functions can't be passed between scripts, some variables *can* but only if they
 In the JS Compatibility docs, you may have noticed `Java.type` to directly grab java classes... to easier facilitate this I have created a [Yarn Mapping Viewer](https://wagyourtail.xyz/Projects/Yarn%20Mappings%20Viewer/App) so you will be able to figure out the obfuscated names of the Minecraft classes/methods/functions you wish to use.
 
 
-# Extensions
+# Extensions *1.2.3+*
 * [Jython](https://github.com/wagyourtail/JsMacros-Jython/releases): Python `2.7` support.
-* [JEP](https://github.com/wagyourtail/JsMacros-JEP/releases): Python `3.8` support, see the JEP section below for setup.
+* [JEP](https://github.com/wagyourtail/JsMacros-JEP/releases): Python `3.8` support.
 * [lua](https://github.com/wagyourtail/JsMacros-Lua/releases): luaj (lua `5.2`) support.
 
 To install an extension, simply download it and add it to your mods folder.
 
 ### Python moved out of the main build for *1.2.3+*
+
+# pre *1.2.3*
+
 
 ## Jython
 
@@ -49,12 +52,12 @@ this is for python 3 support,
 It is annoying to setup but if you go through the effort It will give you full cython compatibility with the newest version of python.
 In order to use `JEP` you will need to install it using the guide for your OS on their [wiki](https://github.com/ninia/jep/wiki).
 
-* for windows:
-  1. make sure you put python and pip in your path when installing.
-  2. install the newest version of [Visual C++ Build Tools](https://visualstudio.microsoft.com/visual-cpp-build-tools/)
-  3. launch the developer command prompt, and run `pip install -U jep`.
-  4. copy the DLL from `Python38\Lib\site-packages\jep\jep.dll` to your minecraft directory
-  5. set the path for the dll and enable JEP support in `.minecraft/config/jsMacros/options.json`
-  6. profit
+## for windows:
+1. make sure you put python and pip in your path when installing.
+2. install the newest version of [Visual C++ Build Tools](https://visualstudio.microsoft.com/visual-cpp-build-tools/)
+3. launch the developer command prompt, and run `pip install -U jep`.
+4. copy the DLL from `Python38\Lib\site-packages\jep\jep.dll` to your minecraft directory
+5. set the path for the dll and enable JEP support in `.minecraft/config/jsMacros/options.json`
+6. profit
 
 if you go through the effort to set this up on linux/mac please Pull-Request the steps or message @wagyourtail on the JsMacros discord
