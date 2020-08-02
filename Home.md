@@ -25,14 +25,10 @@ In the JS Compatibility docs, you may have noticed `Java.type` to directly grab 
 ## Python moved out
 I've moved python out to it's own extension mod
 
-## Extensions
+# Extensions
 * [Jython](https://github.com/wagyourtail/JsMacros-Jython/releases): Python `2.7` support.
 * [JEP](https://github.com/wagyourtail/JsMacros-JEP/releases): Python `3.8` support, see the JEP section below for setup.
 * [lua](https://github.com/wagyourtail/JsMacros-Lua/releases): luaj (lua `5.2`) support.
-
-
-
-# Extensions
 ## Jython
 
 ### *1.0.9+* 
