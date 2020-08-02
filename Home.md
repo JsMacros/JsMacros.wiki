@@ -26,8 +26,7 @@ In the JS Compatibility docs, you may have noticed `Java.type` to directly grab 
 * [JEP](https://github.com/wagyourtail/JsMacros-JEP/releases): Python `3.8` support, see the JEP section below for setup.
 * [lua](https://github.com/wagyourtail/JsMacros-Lua/releases): luaj (lua `5.2`) support.
 
-### Python moved out *1.2.3+*
-I've moved python out to it's own extension mod
+### Python moved out of the main build for *1.2.3+*
 
 ## Jython
 
