@@ -41,11 +41,26 @@ runs a script completely independent of the current script. callback not necceca
 returns an [OptionsHelper](https://github.com/wagyourtail/JsMacros/wiki/Translation-Classes#optionshelper-117)
 
 ## open(String) *1.1.8+*
-`Example:` `jsmacros.open("http://github.com")`
+*Example:* `jsmacros.open("http://github.com")`
 
 opens a URI externally. (`file://` will have it open with default for filetype)
 
 ## getFPS() *1.2.0+*
-`Example:` `jsmacros.getFPS()`
+*Example:* `jsmacros.getFPS()`
 
 returns a string that includes the FPS (as well as some other related things).
+
+## on(String, BiConsumer<String, Map<String, Object>>) *1.2.3+*
+*Example:* `jsmacros.on(eventName, callbackFn)`
+
+this will trigger the callback function on the event. returns an `IEventListener` (you should hold onto this to remove your event listener)
+
+## once(String, BiConsumer<String, Map<String, Object>>) *1.2.3+*
+*Example:* `jsmacros.once(eventName, callbackFn)`
+
+this will trigger the callback function on the next call to the event. returns an `IEventListener`
+
+## off ([String,] IEventListener) *1.2.3+*
+*Example:* `jsmacros.off(eventName, eventListener)`
+
+removes an active listener. returns true if listener was present.
