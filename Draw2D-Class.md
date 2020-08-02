@@ -74,7 +74,7 @@ removes a [RenderCommon$rect](https://github.com/wagyourtail/JsMacros/wiki/Rende
 
 returns the [RenderCommon$image](https://github.com/wagyourtail/JsMacros/wiki/RenderCommon-SubClass#subclass-image-123) object.
 
-##removeImage(RenderCommon$image) *1.2.3+*
+## removeImage(RenderCommon$image) *1.2.3+*
 *Example:* `overlay.removeImage(image)`
 
 remove a [RenderCommon$image](https://github.com/wagyourtail/JsMacros/wiki/RenderCommon-SubClass#subclass-image-123) element from the screen.
