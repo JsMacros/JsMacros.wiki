@@ -31,3 +31,13 @@ class item {
     setItem(item, count); // if item is a ItemStackHelper, don't include count.
 }
 ```
+
+## subclass image *1.2.3+*
+```javascript
+class image {
+    constructor(x, y, width, height, imageid, imageX, imageY, regionWidth, regionHeight, textureWidth, textureHeight);
+    setPos(x, y, width, height);
+    setImage(imageid, imageX, imageY, regionWidth, regionHeight, textureWidth, textureHeight);
+    getImage(); // returns string imageid
+}
+```
