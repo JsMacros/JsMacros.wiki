@@ -5,6 +5,11 @@ The Inventory Class, methods are as follows:
 
 returns a string representation of the inventory type.
 
+## getContainerTitle() *1.2.3+*
+*Example:* `inv.getContainerTitle()`
+
+returns string of the title text of the container.
+
 ## getMap() *1.1.3+*
 *Example:* `inv.getMap()`
 
