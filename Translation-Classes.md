@@ -127,6 +127,7 @@ class ButtonWidgetHelper {
     getWidth(); // returns Int.
     setWidth(width);
     setText(message);
+    getText() //1.2.3+
     getActive(); // is the button clickable.
     setActive(bool); // sets the button clickable
     getRaw(); // returns the ButtonWidget
