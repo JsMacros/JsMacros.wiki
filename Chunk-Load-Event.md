@@ -6,3 +6,4 @@ This event passes some arguments to javascript which can be accessed by the Arra
 
 * **x:** x chunk coord.
 * **z:** z chunk coord.
+* **fullChunk:** boolean representing full/partial chunk load state.
