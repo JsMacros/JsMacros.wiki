@@ -43,4 +43,7 @@
   * [ARMOR_CHANGE](https://github.com/wagyourtail/JsMacros/wiki/Armor-Change-Event)
   * [BOSSBAR_UPDATE](https://github.com/wagyourtail/JsMacros/wiki/BossBar-Update-Event)
   * [SIGN_EDIT](https://github.com/wagyourtail/JsMacros/wiki/Sign-Edit-Event)
+  * [CHUNK_LOAD](https://github.com/wagyourtail/JsMacros/wiki/Chunk-Load-Event)
+  * [CHUNK_UNLOAD](https://github.com/wagyourtail/JsMacros/wiki/Chunk-Unload-Event)
+  * [BLOCK_UPDATE](https://github.com/wagyourtail/JsMacros/wiki/Block-Update-Event)
 * [Translation Classes](https://github.com/wagyourtail/JsMacros/wiki/Translation-Classes)
