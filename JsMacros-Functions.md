@@ -3,12 +3,12 @@ the JsMacros functions are:
 ## getProfile()
 *Example:* `jsmacros.getProfile()`
 
-returns the currently used `xyz.wagyourtail.jsmacros.profile.Profile` class.
+returns the main instance of the [xyz.wagyourtail.jsmacros.profile.Profile](https://github.com/wagyourtail/JsMacros/blob/master/src/main/java/xyz/wagyourtail/jsmacros/profile/Profile.java) class.
 
 ## getConfig()
 *Example:* `jsmacros.getConfig()`
 
-returns the currently used `xyz.wagyourtail.jsmacros.config.ConfigManager` class.
+returns the main instance of the [xyz.wagyourtail.jsmacros.config.ConfigManager](https://github.com/wagyourtail/JsMacros/blob/master/src/main/java/xyz/wagyourtail/jsmacros/config/ConfigManager.java) class.
 
 ## getRunningThreads() *1.0.5+*
 *Example:* `jsmacros.getRunningThreads()`
