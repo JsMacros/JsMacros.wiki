@@ -64,3 +64,13 @@ this will trigger the callback function on the next call to the event. returns a
 *Example:* `jsmacros.off(eventName, eventListener)`
 
 removes an active listener. returns true if listener was present.
+
+## connect(String [, Int]) *1.2.3+*
+*Example:* `jsmacros.connect(ip, port)`
+
+connect to a server.
+
+## disconnect() *1.2.3+*
+*Example:* `jsmacros.disconnect()`
+
+disconnects from a server.
