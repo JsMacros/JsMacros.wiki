@@ -11,6 +11,7 @@
   * [Hud](https://github.com/wagyourtail/JsMacros/wiki/Hud-Functions)
   * [Request](https://github.com/wagyourtail/JsMacros/wiki/Request-Functions)
   * [FS](https://github.com/wagyourtail/JsMacros/wiki/FS-Functions)
+  * [Reflection](https://github.com/wagyourtail/JsMacros/wiki/Reflection-Functions)
 * Classes
   * [Inventory](https://github.com/wagyourtail/JsMacros/wiki/Inventory-Class)
   * [Screen](https://github.com/wagyourtail/JsMacros/wiki/Screen-Class)
