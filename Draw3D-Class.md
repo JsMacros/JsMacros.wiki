@@ -15,7 +15,7 @@ Initialize, to call this it is easiest to refer to [Hud](https://github.com/wagy
 returns the [box](#subclass-box-106) object.
 
 ## removeBox(Draw3D$box) *1.0.6+*
-*Example:* `overlay.removeText(t)`
+*Example:* `overlay.removeBox(t)`
 
 removes a [box](#subclass-box-106) element from the screen.
 
@@ -33,7 +33,7 @@ returns an `ArrayList` of [box](#subclass-box-106) elements.
 returns the [box](#subclass-box-106) object.
 
 ## removeLine(Draw3D$line) *1.0.6+*
-*Example:* `overlay.removeText(t)`
+*Example:* `overlay.removeLine(t)`
 
 removes a [box](#subclass-box-106) element from the screen.
 
