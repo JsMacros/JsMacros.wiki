@@ -79,3 +79,8 @@ returns a string representation of the current server's address.
 *Example:* `world.writeSign(line1, line2, line3, line4)`
 
 returns a boolean of whether sign screen was open.
+
+## getBiomeAt(int, int) *1.2.3+*
+*Example:* `world.getBiomeAt(x,z)`
+
+returns string of biome at a position.
