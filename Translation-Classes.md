@@ -37,6 +37,7 @@ class EntityHelper {
      isGlowing() // 1.1.9+
      isInLava() // 1.1.9+
      isOnFire() // 1.1.9+
+     getStatusEffects() // 1.2.4+
      getRaw();  // returns the Entity class that was passed in.
 }
 ```
@@ -191,4 +192,13 @@ class TextFieldWidgetHelper {
     getStyle(); //string
     getName(); //textHelper
     getRaw(); //returns the raw BossBar
+```
+
+### StatusEffectHelper *1.2.4+*
+```javascript
+    constructor(net.minecraft.entity.effect.StatusEffectInstance);
+    getId();
+    getStrength();
+    getTime();
+    getRaw();
 ```
