@@ -30,8 +30,13 @@ class thread {
 
 returns a string of the Minecraft Version.
 
-## runScript(String, Consumer\<String\>) *1.1.5+*
+## runScript(String [, Consumer\<String\>]) *1.1.5+*
 *Example:* `jsmacros.runScript("./test.js", (err) => {console.log(err);});`
+
+runs a script file completely independent of the current script. callback not neccecairy, but could be useful.
+
+## runScript(String, String [, Consumer\<String\>]) *1.2.4+*
+*Example:* `jsmacros.runScript(extension, scriptstring, callback);`
 
 runs a script completely independent of the current script. callback not neccecairy, but could be useful.
 
