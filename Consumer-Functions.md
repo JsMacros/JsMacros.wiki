@@ -1,0 +1,9 @@
+# 1.2.4+
+This Library is re-implemented in every language to make the language's functions into consumers and to make them compatible with the languages threading rule set. ie. `js` can only run one consumer at a time, `JEP` must all be run on the main thread. `jython` and `lua` don't have any restrictions.
+
+
+## toConsumer(Object) *1.2.4+*
+*Example:* `consumer.toConsumer((e) => chat.log(e))`
+
+## toBiConsumer(Object, Object) *1.2.4+*
+*Example:* `consumer.toBiConsumer((e, i) => chat.log(e))`
