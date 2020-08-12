@@ -25,6 +25,7 @@
   * [FileHandler](https://github.com/wagyourtail/JsMacros/wiki/FileHandler-Class)
 * Events
   * [KEY](https://github.com/wagyourtail/JsMacros/wiki/Key-Event)
+  * [PROFILE_LOAD](https://github.com/wagyourtail/JsMacros/wiki/Profile-Load-Event)
   * [JOIN_SERVER](https://github.com/wagyourtail/JsMacros/wiki/Join-Server-Event)
   * [SEND_MESSAGE](https://github.com/wagyourtail/JsMacros/wiki/Send-Message-Event)
   * [RECV_MESSAGE](https://github.com/wagyourtail/JsMacros/wiki/Recieve-Message-Event)
