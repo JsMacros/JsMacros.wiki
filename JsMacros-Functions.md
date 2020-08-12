@@ -70,11 +70,6 @@ this will trigger the callback function on the next call to the event. returns a
 
 removes an active listener. returns true if listener was present.
 
-## getServerAddress() *1.2.3+*
-*Example:* `jsmacros.getServerAddress()`
-
-returns a server address like the join event
-
 ## connect(String [, Int]) *1.2.3+*
 *Example:* `jsmacros.connect(ip, port)`
 
