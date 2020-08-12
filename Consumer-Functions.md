@@ -4,9 +4,15 @@ This Library is re-implemented in every language to make the language's function
 * `JEP` must all be run on JEP's main thread. 
 * `jython` and `lua` don't have any restrictions.
 
-
 ## toConsumer(Object) *1.2.4+*
 *Example:* `consumer.toConsumer((e) => chat.log(e))`
 
 ## toBiConsumer(Object, Object) *1.2.4+*
 *Example:* `consumer.toBiConsumer((e, i) => chat.log(e))`
+
+#
+# JEP ONLY
+
+## stop() *JEP version: 1.0.1*
+stops the current `JEP` interpreter instance early.
+for more info see the [JEP readme](https://github.com/wagyourtail/JsMacros-jep#101).
