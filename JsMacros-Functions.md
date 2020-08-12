@@ -79,3 +79,8 @@ connect to a server.
 *Example:* `jsmacros.disconnect()`
 
 disconnects from a server.
+
+## waitTick() *1.2.4+*
+*Example:* `jsmacros.waitTick()`
+
+Waits for the next minecraft tick. For when you need to just wait to the next tick, not a fixed length of time.
