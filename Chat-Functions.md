@@ -36,3 +36,8 @@ display a large title in the middle of the screen.
 *Example:* `chat.actionbar(text, tinted)`
 
 displays a small title above the hotbar (like the item names)
+
+## toast(Object, Object) *1.2.5+*
+*Example:* `chat.toast(title, description)`
+
+display a toast (the message in the top right).
