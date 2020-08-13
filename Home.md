@@ -2,6 +2,8 @@ Welcome to JSMacros!
 
 This is a guide for how to use this mod and some things you can do with it.
 
+## [Join The Discord](https://discord.gg/P6W58J8)
+
 # Releases
 
 ## [Stable Builds:](https://github.com/wagyourtail/JsMacros/releases)
