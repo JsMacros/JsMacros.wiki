@@ -49,5 +49,6 @@
   * [CHUNK_LOAD](https://github.com/wagyourtail/JsMacros/wiki/Chunk-Load-Event)
   * [CHUNK_UNLOAD](https://github.com/wagyourtail/JsMacros/wiki/Chunk-Unload-Event)
   * [BLOCK_UPDATE](https://github.com/wagyourtail/JsMacros/wiki/Block-Update-Event)
-  * [EXP_CHANGE](https://github.com/wagyourtail/JsMacros/wiki/EXP_Change-Event) 
+  * [EXP_CHANGE](https://github.com/wagyourtail/JsMacros/wiki/EXP_Change-Event)
+  * [ITEM_PICKUP](https://github.com/wagyourtail/JsMacros/wiki/Item_Pickup-Event) 
 * [Translation Classes](https://github.com/wagyourtail/JsMacros/wiki/Translation-Classes)
