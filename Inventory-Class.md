@@ -21,6 +21,11 @@ returns a `HashMap<String, int[]>` of the inventory mappings different depending
 }
 ```
 
+## getSelectedHotbarSlotIndex() *1.2.5+*
+*Example:* `inv.getSelectedHotbarSlotIndex()`
+
+returns the index of the selected hotbar slot.
+
 ## getSlotUnderMouse() *1.1.3+*
 *Example:* `inv.getSlotUnderMouse()`
 
