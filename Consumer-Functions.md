@@ -1,5 +1,5 @@
 # 1.2.5+
-This Library is re-implemented in every language to make the language's functions into consumers and to make them compatible with each languages threading rule set:
+This Library is re-implemented in every language to make the language's functions into consumers and to make them compatible with each language's threading rule set, and to turn the languages implementations of functions into consumers:
 * `js` can only run one consumer at a time.
 * `JEP` must all be run on JEP's main thread. 
 * `jython` and `lua` don't have any restrictions.
