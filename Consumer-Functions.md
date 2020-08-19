@@ -13,6 +13,6 @@ This Library is re-implemented in every language to make the language's function
 #
 # JEP ONLY
 
-## stop() *JEP version: 1.0.1*
+## stop() *JEP version: 1.0.1+*
 stops the current `JEP` interpreter instance early.
 for more info see the [JEP readme](https://github.com/wagyourtail/JsMacros-jep#101).
