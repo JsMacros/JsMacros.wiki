@@ -24,3 +24,12 @@ returns an instance of the [BlockDataHelper](https://github.com/wagyourtail/JsMa
 *Example:* `player.rayTraceEntity()`
 
 returns an instance of the [EntityHelper](https://github.com/wagyourtail/JsMacros/wiki/Translation-Classes#entityhelper) class
+
+## takeScreenshot(String[, String], Consumer<TextHelper>)
+*Example:* `player.takeScreenshot(folder, file, (chatmsg) => {chat.log(chatmsg)})`
+
+`folder` is relative to the base macro directory, 
+it will put the screenshot inside a folder created there called `screenshots`.
+ie. if you have a folder name of `./test`, it will put the screenshot in `./test/screenshots`.
+
+Takes a screenshot and callback's a [TextHelper](https://github.com/wagyourtail/JsMacros/wiki/Translation-Classes#texthelper-108) representing the chat message.
