@@ -25,7 +25,7 @@ returns an instance of the [BlockDataHelper](https://github.com/wagyourtail/JsMa
 
 returns an instance of the [EntityHelper](https://github.com/wagyourtail/JsMacros/wiki/Translation-Classes#entityhelper) class
 
-## takeScreenshot(String[, String], Consumer<TextHelper>)
+## takeScreenshot(String[, String], Consumer<TextHelper>) *1.2.6+*
 *Example:* `player.takeScreenshot(folder, file, (chatmsg) => {chat.log(chatmsg)})`
 
 `folder` is relative to the base macro directory, 
