@@ -180,6 +180,8 @@ class TextFieldWidgetHelper {
     setFov(doub)
     getRenderDistance() //int
     setRenderDistance(int)
+    getWidth() //1.2.6+
+    getHeight() //1.2.6+
     setWidth(int) //1.2.6+
     setHeight(int) //1.2.6+
     setSize(int, int) //1.2.6+ 
