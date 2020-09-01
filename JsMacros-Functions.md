@@ -80,7 +80,9 @@ connect to a server.
 
 disconnects from a server.
 
-## waitTick() *1.2.4+*
-*Example:* `jsmacros.waitTick()`
+## waitTick([int]) *1.2.4+*
+*Example:* `jsmacros.waitTick(ticks)`
+
+* `ticks` is `1.2.6+`
 
 Waits for the next minecraft tick. For when you need to just wait to the next tick, not a fixed length of time.
