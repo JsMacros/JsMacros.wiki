@@ -84,3 +84,18 @@ returns a boolean of whether sign screen was open.
 *Example:* `world.getBiomeAt(x,z)`
 
 returns string of biome at a position.
+
+## getRespawnPos() *1.2.6+*
+*Example:* `world.getRespawnPos()`
+
+returns a [BlockPosHelper](https://github.com/wagyourtail/JsMacros/wiki/Translation-Classes#blockposhelper-126).
+
+## getDifficulty() *1.2.6+*
+*Example:* `world.getDifficulty()`
+
+returns the `int` representing difficulty.
+
+## getMoonPhase() *1.2.6+*
+*Example:* `world.getMoonPhase()`
+
+returns the `int` representation of moon phase.
