@@ -207,3 +207,11 @@ class TextFieldWidgetHelper {
     getTime();
     getRaw();
 ```
+
+## BlockPosHelper *1.2.6+*
+```javascript
+    constructor(net.minecraft.util.math.BlockPos);
+    getX();
+    getY();
+    getZ();
+```
