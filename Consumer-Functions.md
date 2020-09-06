@@ -17,7 +17,7 @@ with the "Async" consumers, they still are limited to the language limitations, 
 ## toAsyncConsumer(Object) *1.2.6+*
 *Example:* `consumer.toAsyncConsumer((e) => chat.log(e))`
 
-## toAsyoncBiConsumer(Object, Object) *1.2.6+*
+## toAsyncBiConsumer(Object, Object) *1.2.6+*
 *Example:* `consumer.toAsyncBiConsumer((e, i) => chat.log(e))`
 
 #
