@@ -5,11 +5,6 @@ the keybind functions are:
 
 Presses/Depresses a key.
 
-## getKeyCode(String)
-*Example:* `keybind.getKeyCode("key.keyboard.w");`
-
-Returns a `net.minecraft.client.util.InputUtil.KeyCode`.
-
 ## getKeyBindings() *1.2.2+*
 *Example:* `keybind.getKeyBindings()`
 
@@ -24,6 +19,13 @@ sets the bound key for a keybind.
 *Example:* `keybind.keyBind(bindName, pressed)`
 
 uses the name of a bind, rather than the name of a key to set the pressed state.
+
+#you can probably ignore these ones:
+
+## getKeyCode(String)
+*Example:* `keybind.getKeyCode("key.keyboard.w");`
+
+Returns a `net.minecraft.client.util.InputUtil.KeyCode`.
 
 ## key(net.minecraft.client.util.InputUtil.KeyCode, Bool)
 *Example:* `keybind.key(keybind.getKeyCode("key.keyboard.w"), True);`
