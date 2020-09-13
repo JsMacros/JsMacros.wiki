@@ -20,7 +20,7 @@ sets the bound key for a keybind.
 
 uses the name of a bind, rather than the name of a key to set the pressed state.
 
-#you can probably ignore these ones:
+# you can probably ignore these ones:
 
 ## getKeyCode(String)
 *Example:* `keybind.getKeyCode("key.keyboard.w");`
