@@ -8,7 +8,7 @@ The File Handler Methods Are As Follows:
 
 Initialize, to call this it is easiest to refer to [FS](https://github.com/wagyourtail/JsMacros/wiki/FS-Functions#openstring-118)
 
-## write(String) *1.1.8+*
+## write(String|Byte[]) *1.1.8+*
 *Example:* `file.write(content)`
 
 Write string to file.
@@ -20,5 +20,12 @@ Append string to file.
 
 ## read() *1.1.8+*
 *Example:* `file.read()`
+
+returns the file contents as a `String`.
+
+## readBytes() *1.2.6*
+*Example:* `file.readBytes()`
+
+returns a `byte[]` of the file contents.
 
 read file, returns a string.
