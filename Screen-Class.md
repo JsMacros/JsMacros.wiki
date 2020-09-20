@@ -137,7 +137,7 @@ returns the generated [TextFieldWidgetHelper](https://github.com/wagyourtail/JsM
 removes a [TextFieldWidgetHelper](https://github.com/wagyourtail/JsMacros/wiki/Translation-Classes#textfieldwidgethelper-105) from the screen.
 
 ## addText(String, Int, Int, Int, Bool, [double, float]) *1.0.5+*
-*Example:* `overlay.addText("Text", x, y, argbHex, shadow, scale, rotation)`
+*Example:* `overlay.addText("Text", x, y, rgbHex, shadow, scale, rotation)`
 
 * `scale`/`rotation` optionals were added in *1.2.6+*
 
