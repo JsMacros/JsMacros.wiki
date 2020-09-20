@@ -1,6 +1,4 @@
 # *1.1.9+*
-the Websocket2 class extends [WebSocketAdapter](https://takahikokawasaki.github.io/nv-websocket-client/com/neovisionaries/ws/client/WebSocketAdapter.html)
-
 
 ## Websocket2(String) *1.1.9+*
 *Example:* `new Websocket2(address)`
