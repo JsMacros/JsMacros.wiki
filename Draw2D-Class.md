@@ -12,7 +12,8 @@ put a js function here for initializing elements.
 *Example:* 
 ```javascript
 hud.onInit = (hud_obj) => {
-    hud_obj.addText("hello, world!", 0, 0, 0xFFFFFFFF, true);
+    let argb = 0xFFFFFFFF;
+    hud_obj.addText("hello, world!", 0, 0, argb, true);
 }
 ```
 
