@@ -25,6 +25,11 @@ returns an instance of the [BlockDataHelper](https://github.com/wagyourtail/JsMa
 
 returns an instance of the [EntityHelper](https://github.com/wagyourtail/JsMacros/wiki/Translation-Classes#entityhelper) class
 
+## writeSign(String, String, String, String) *1.2.2+*
+*Example:* `world.writeSign(line1, line2, line3, line4)`
+
+returns a boolean of whether sign screen was open.
+
 ## takeScreenshot(String[, String], Consumer<TextHelper>) *1.2.6+*
 *Example:* `player.takeScreenshot(folder, file, (chatmsg) => {chat.log(chatmsg)})`
 
