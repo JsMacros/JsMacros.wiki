@@ -12,8 +12,8 @@ put a js function here for initializing elements.
 *Example:* 
 ```javascript
 hud.onInit = (hud_obj) => {
-    let argb = 0xFFFFFFFF;
-    hud_obj.addText("hello, world!", 0, 0, argb, true);
+    let rgb = 0xFFFFFF;
+    hud_obj.addText("hello, world!", 0, 0, rgb, true);
 }
 ```
 
@@ -48,7 +48,7 @@ returns an `ArrayList` of [RenderCommon$item](https://github.com/wagyourtail/JsM
 returns an `ArrayList` of [RenderCommon$image](https://github.com/wagyourtail/JsMacros/wiki/RenderCommon-SubClass#subclass-image-123) elements.
 
 ## addText(String, Int, Int, Int, Bool, [double, float]) *1.0.5+*
-*Example:* `overlay.addText("Text", x, y, argbHex, shadow, scale, rotation)`
+*Example:* `overlay.addText("Text", x, y, rgbHex, shadow, scale, rotation)`
 
 * `scale`/`rotation` optionals were added in *1.2.6+*
 
