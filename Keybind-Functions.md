@@ -20,6 +20,11 @@ sets the bound key for a keybind.
 
 uses the name of a bind, rather than the name of a key to set the pressed state.
 
+## getPressedKeys() *1.2.6+*
+*Example:* `keybind.getPressedKeys()`
+
+returns a `List<String>` of keys that are currently pressed.
+
 # you can probably ignore these ones:
 
 ## getKeyCode(String)
