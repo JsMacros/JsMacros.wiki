@@ -19,7 +19,7 @@ returns a [java.lang.reflect.Field](https://docs.oracle.com/javase/8/docs/api/ja
 *Example:* `reflection.invokeMethod(method, instance, [params])`
 
 Invokes the method, this is mainly here because python had issues where all numbers would get converted to `long`s.
-I'd actually suggest not using this unless you're using java.
+I'd actually suggest not using this unless you're using python or have issues with invoking the other way.
 
 ## loadJarFile(String) *1.2.6+*
 *Example:* `reflection.loadJarFile(jarName)`
