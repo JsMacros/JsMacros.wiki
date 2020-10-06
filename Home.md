@@ -1,8 +1,13 @@
+# This wiki is outdated, visit the new website at
+https://jsmacros.wagyourtail.xyz/
+
+
 Welcome to JSMacros!
 
 This is a guide for how to use this mod and some things you can do with it.
 
 ## [Join The Discord](https://discord.gg/P6W58J8)
+
 
 ## Releases: 
 * https://www.curseforge.com/minecraft/mc-mods/jsmacros
